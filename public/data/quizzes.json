@@ -1,0 +1,4312 @@
+{
+  "schema_version": 1,
+  "generated": "2026-11-25",
+  "source": "original hub content by Atlas; topics from the course's lesson titles only",
+  "items": [
+    {
+      "id": "m00-q01",
+      "module_id": "m00",
+      "module_order": 0,
+      "module_slug": "getting-started",
+      "module_title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+      "type": "mcq",
+      "question": "You have about 6 hours a week for a long, step-by-step DevOps course. Which habit usually helps you remember the most?",
+      "options": [
+        {
+          "id": "a",
+          "text": "One long weekend session that covers as many videos as possible, with no review in between",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Saving all review for the end of the course",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Watching every video at double speed and skipping the demos so you finish the course sooner",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Several shorter sessions across the week, each starting with a quick review of earlier topics",
+          "correct": true
+        }
+      ],
+      "explanation": "Spreading practice out and reviewing earlier material beats cramming for long-term memory.",
+      "related_lesson": "2 - Recommended Learning Schedule",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m00-q02",
+      "module_id": "m00",
+      "module_order": 0,
+      "module_slug": "getting-started",
+      "module_title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+      "type": "mcq",
+      "question": "Why do DevOps learning paths usually cover Linux and Git before Docker and Kubernetes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Linux and Git are older, so they're taught first for historical reasons",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Docker and Kubernetes are optional, so they're kept for the end",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Docker and Kubernetes only run on computers that already have Git and a Linux desktop installed",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "The later tools assume you're comfortable with the shell, files, permissions and version control",
+          "correct": true
+        }
+      ],
+      "explanation": "Containers and clusters are driven from the command line and configured in files kept in Git, so those basics come first.",
+      "related_lesson": "1 - Bootcamp Overview",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m00-q03",
+      "module_id": "m00",
+      "module_order": 0,
+      "module_slug": "getting-started",
+      "module_title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+      "type": "mcq",
+      "question": "A hands-on demo fails on your machine. What's the most useful first step?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Skip every remaining demo in the module and come back to them after finishing the course",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Read the exact error and compare your setup (versions, OS, paths) with the one in the lesson",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Reinstall your operating system and the tools from scratch, then run the demo again",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Restart the whole module from its first video in case you missed a step somewhere early on",
+          "correct": false
+        }
+      ],
+      "explanation": "Most demo failures come from small setup differences, and the error message usually points right at them.",
+      "related_lesson": "4 - How to Work Through the Bootcamp [IMPORTANT]",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m00-q04",
+      "module_id": "m00",
+      "module_order": 0,
+      "module_slug": "getting-started",
+      "module_title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+      "type": "mcq",
+      "question": "What's the main benefit of typing demo commands yourself instead of only watching them?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lessons can only be marked complete after the commands have been typed in",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "It makes the videos shorter, because you can skip the parts where commands are typed",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It guarantees you never see an error later",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "You practice recalling the commands and hit the same errors you'd hit at work",
+          "correct": true
+        }
+      ],
+      "explanation": "Doing the work builds recall and troubleshooting skill; watching alone feels productive but fades quickly.",
+      "related_lesson": "4 - How to Work Through the Bootcamp [IMPORTANT]",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m00-q05",
+      "module_id": "m00",
+      "module_order": 0,
+      "module_slug": "getting-started",
+      "module_title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+      "type": "mcq",
+      "question": "A course certificate or digital badge helps most in a job search when...",
+      "options": [
+        {
+          "id": "a",
+          "text": "it's backed by projects you can show and explain, such as repos with working pipelines",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "it's the only item listed on your resume, so recruiters can't miss it",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "you earn it as fast as possible by skipping the projects and only watching the videos",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "it replaces the need to talk about your experience in interviews",
+          "correct": false
+        }
+      ],
+      "explanation": "Employers trust evidence they can inspect; the badge opens the door and your projects make the case.",
+      "related_lesson": "3 - How to Prepare for Digital Badge Certificate [IMPORTANT]",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m01-q01",
+      "module_id": "m01",
+      "module_order": 1,
+      "module_slug": "intro-devops",
+      "module_title": "1 - Introduction to DevOps",
+      "type": "mcq",
+      "question": "What problem was DevOps mainly created to solve?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A shortage of programming languages that are suitable for building large web applications",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Slow, error-prone handoffs between the people who build software and the people who run it",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "The high price of cloud servers compared with running your own data center",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "The need to replace developers with automated scripts that write and ship code",
+          "correct": false
+        }
+      ],
+      "explanation": "DevOps joins development and operations through shared ownership and automation so changes reach users faster and more safely.",
+      "related_lesson": "1 - Introduction to DevOps",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m01-q02",
+      "module_id": "m01",
+      "module_order": 1,
+      "module_slug": "intro-devops",
+      "module_title": "1 - Introduction to DevOps",
+      "type": "mcq",
+      "question": "Which of these is a core DevOps practice?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Configuring each server by hand over remote desktop",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Shipping one large release once or twice a year",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Keeping development and operations in separate teams with ticket handoffs",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Automating build, test and deployment in a CI/CD pipeline",
+          "correct": true
+        }
+      ],
+      "explanation": "Automated pipelines make every change go through the same repeatable steps.",
+      "related_lesson": "1 - Introduction to DevOps",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m01-q03",
+      "module_id": "m01",
+      "module_order": 1,
+      "module_slug": "intro-devops",
+      "module_title": "1 - Introduction to DevOps",
+      "type": "mcq",
+      "question": "What does continuous integration (CI) mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monitoring tools are built into the database so every query is checked continuously",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Developers merge small changes into a shared branch often, and each merge is built and tested automatically",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Code goes straight to production without tests, so users find the bugs faster",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "All of the company's servers are combined into one large machine that runs every app",
+          "correct": false
+        }
+      ],
+      "explanation": "Frequent merges with automatic checks catch integration problems while they're still small.",
+      "related_lesson": "1 - Introduction to DevOps",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m01-q04",
+      "module_id": "m01",
+      "module_order": 1,
+      "module_slug": "intro-devops",
+      "module_title": "1 - Introduction to DevOps",
+      "type": "mcq",
+      "question": "What's the difference between continuous delivery and continuous deployment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Continuous delivery is used for mobile apps; continuous deployment is used for websites",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Delivery keeps every change ready to release behind a manual approval; deployment releases every passing change automatically",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "They are two names for exactly the same practice, and teams use whichever term they prefer",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Deployment keeps every change ready behind a manual approval; delivery releases each passing change automatically",
+          "correct": false
+        }
+      ],
+      "explanation": "The only difference is whether a human presses the final release button.",
+      "related_lesson": "1 - Introduction to DevOps",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m01-q05",
+      "module_id": "m01",
+      "module_order": 1,
+      "module_slug": "intro-devops",
+      "module_title": "1 - Introduction to DevOps",
+      "type": "mcq",
+      "question": "Which is the best example of infrastructure as code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Application code that happens to run on servers",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A wiki page that lists every server's IP address, OS version and owner",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Creating servers by clicking through a cloud console and saving screenshots of the settings",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Servers and networks defined in version-controlled files that a tool applies",
+          "correct": true
+        }
+      ],
+      "explanation": "IaC means the desired infrastructure lives in files you can review, version and re-apply.",
+      "related_lesson": "1 - Introduction to DevOps",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q01",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "Which directory usually holds system-wide configuration files on Linux?",
+      "options": [
+        {
+          "id": "a",
+          "text": "/home",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "/etc",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "/tmp",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "/bin",
+          "correct": false
+        }
+      ],
+      "explanation": "/etc holds configuration such as /etc/passwd and /etc/ssh/sshd_config; /bin holds programs and /home holds user files.",
+      "related_lesson": "4 - Linux File System",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q02",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "What permissions does `chmod 640 notes.txt` set?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Owner can read and write, group can read, others get nothing",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Owner can read, group can read and write, others can write",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Owner can read, write and execute, group can read and write, others get nothing",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Everyone can read and write",
+          "correct": false
+        }
+      ],
+      "explanation": "Each digit is r=4 + w=2 + x=1 for owner, group and others: 6=rw-, 4=r--, 0=---.",
+      "related_lesson": "10 - File Ownership & Permissions (Users & Permissions - Part 2)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q03",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "What does `ls -l /var/log | grep error > out.txt` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deletes every line containing 'error' from the files in /var/log",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Searches inside every log file in /var/log for the word 'error'",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Lists /var/log, keeps only listing lines containing 'error', and appends them to out.txt",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Lists /var/log, keeps only listing lines containing 'error', and overwrites out.txt with them",
+          "correct": true
+        }
+      ],
+      "explanation": "The pipe sends the listing (not the file contents) to grep, and a single > replaces the file's contents.",
+      "related_lesson": "11 - Basic Linux Commands - Pipes & Redirects (CLI - Part 3)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q04",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "In Vim, how do you save your changes and quit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Press Esc, type :wq and press Enter",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Type exit and press Enter",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Press Esc, type :q! and press Enter",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Press Ctrl+S, then Ctrl+Q",
+          "correct": false
+        }
+      ],
+      "explanation": ":w writes and :q quits; :q! quits and throws away unsaved changes.",
+      "related_lesson": "8 - Working with Vim Editor",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q05",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "You run `MY_VAR=hello` in your shell, then start a script that can't see MY_VAR. What fixes it?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Run the script with sudo",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Add MY_VAR=hello to the /etc/hosts file",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Run `set MY_VAR` before starting the script",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Run `export MY_VAR=hello` so child processes inherit it",
+          "correct": true
+        }
+      ],
+      "explanation": "Without export the variable exists only in the current shell; export passes it to programs you start from it.",
+      "related_lesson": "15 - Environment Variables",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q06",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "Which file on a server lists the public keys allowed to log in as that user over SSH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "~/.ssh/id_ed25519",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "~/.ssh/authorized_keys",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "~/.ssh/known_hosts",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "/etc/passwd",
+          "correct": false
+        }
+      ],
+      "explanation": "authorized_keys holds the public keys allowed to log in; known_hosts on your own machine remembers servers you've already connected to.",
+      "related_lesson": "17 - SSH",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q07",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "On Ubuntu, which command installs nginx from the configured package repositories?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sudo get nginx",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "sudo install nginx",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "sudo apt fetch nginx",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "sudo apt install nginx",
+          "correct": true
+        }
+      ],
+      "explanation": "apt is the package manager on Debian and Ubuntu; RHEL-family systems use dnf (formerly yum).",
+      "related_lesson": "7 - Package Manager - Installing Software on Linux",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m02-q08",
+      "module_id": "m02",
+      "module_order": 2,
+      "module_slug": "linux-basics",
+      "module_title": "2 - Operating Systems & Linux Basics",
+      "type": "mcq",
+      "question": "What is a hypervisor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A network device that sends incoming traffic to the right VM",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Software that creates and runs virtual machines on a host computer",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A Linux command for watching running processes",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A faster kind of CPU designed for running servers",
+          "correct": false
+        }
+      ],
+      "explanation": "Examples include VirtualBox, VMware and KVM; each VM gets virtual CPU, memory and disk.",
+      "related_lesson": "2 - Introduction to Virtualization & Virtual Machines",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q01",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "What does `git add` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Creates a new branch",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Uploads your commits to the remote repository",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Stages changes so they go into the next commit",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Adds a new remote repository",
+          "correct": false
+        }
+      ],
+      "explanation": "Git commits only what's staged; git push is what uploads.",
+      "related_lesson": "4 - Working with Git",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q02",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "You need to undo a commit that's already been pushed to a shared branch. What's the safe way?",
+      "options": [
+        {
+          "id": "a",
+          "text": "`git revert <commit>`, which adds a new commit that reverses it",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Delete the .git folder and clone again",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "`git reset --hard` to the earlier commit, then force-push",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "`git stash` the commit",
+          "correct": false
+        }
+      ],
+      "explanation": "Revert leaves shared history alone; resetting and force-pushing rewrites history other people already have.",
+      "related_lesson": "14 - Undoing commits",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q03",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "What does `git stash` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permanently deletes your uncommitted changes so you can start again from the last commit",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Commits your changes to a hidden branch on the remote so teammates can review them",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Merges your changes into main",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Sets your uncommitted changes aside and cleans the working directory so you can switch tasks",
+          "correct": true
+        }
+      ],
+      "explanation": "`git stash pop` brings the changes back when you're ready.",
+      "related_lesson": "12 - Git stash",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q04",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "You add a file you'd already committed to .gitignore, but Git still tracks it. Why?",
+      "options": [
+        {
+          "id": "a",
+          "text": ".gitignore rules only take effect after the next push to the remote repository",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Git needs a restart before it reads .gitignore",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": ".gitignore only affects untracked files; run `git rm --cached <file>` to stop tracking it",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ignore rules only apply to whole folders; single files have to be listed in .git/config",
+          "correct": false
+        }
+      ],
+      "explanation": "Once a file is tracked, Git keeps tracking it until you remove it from the index.",
+      "related_lesson": "11 - Gitignore",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q05",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "What does rebasing your feature branch onto main do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Replays your commits on top of the latest main, giving a straight-line history",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Creates a single merge commit that joins your branch and main, keeping both histories",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Reverts all your commits on the branch",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Deletes the remote copy of your branch",
+          "correct": false
+        }
+      ],
+      "explanation": "Rebase rewrites your branch's commits; a merge keeps them and adds a merge commit.",
+      "related_lesson": "9 - Rebase",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m03-q06",
+      "module_id": "m03",
+      "module_order": 3,
+      "module_slug": "git",
+      "module_title": "3 - Version Control with Git",
+      "type": "mcq",
+      "question": "You see `<<<<<<<`, `=======` and `>>>>>>>` in a file after a merge. What does that mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Git couldn't combine two changes to the same lines; you pick the final content, then add and commit",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "The file is corrupted and has to be restored from the remote before you can continue",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "The branch was deleted during the merge",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Git merged both versions automatically and is only marking where the changes came from",
+          "correct": false
+        }
+      ],
+      "explanation": "Edit the file to the version you want, remove the markers, then `git add` it and finish the merge.",
+      "related_lesson": "10 - Resolving Merge Conflicts",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q01",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "Which database is a key-value store often used as a cache?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Redis",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "PostgreSQL",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Neo4j",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "MySQL",
+          "correct": false
+        }
+      ],
+      "explanation": "Redis keeps keys and values in memory, which makes it very fast for caching and sessions.",
+      "related_lesson": "2 - Database Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q02",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "What best describes a relational database?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nodes and the relationships between them",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A big in-memory map from keys to values",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Collections of JSON documents that can each have a different shape",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Tables with a defined schema, linked by keys and queried with SQL",
+          "correct": true
+        }
+      ],
+      "explanation": "Examples are PostgreSQL and MySQL; the schema and relations enforce structure.",
+      "related_lesson": "2 - Database Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q03",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "How does a document database such as MongoDB store data?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As JSON-like documents whose structure can vary from one to the next",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "As points along a time axis only",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "As a single key mapped to a single string",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "As fixed rows and columns that all share one schema",
+          "correct": false
+        }
+      ],
+      "explanation": "Flexible documents fit data whose shape changes often.",
+      "related_lesson": "2 - Database Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q04",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "Why shouldn't database credentials be hard-coded in application code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Credentials can only be read from a config file named db.ini",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Hard-coded credentials make every query slower because they're checked at runtime",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Databases detect and reject passwords that were stored in source code",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "They'd end up in Git and differ per environment; pass them in through env vars or a secrets store",
+          "correct": true
+        }
+      ],
+      "explanation": "Keeping secrets out of code keeps them out of version history and lets each environment use its own.",
+      "related_lesson": "1 - Databases in development process",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q05",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "A common way for a developer to get a database while working locally is to...",
+      "options": [
+        {
+          "id": "a",
+          "text": "develop without any database at all and connect one only at release time",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "connect straight to the production database so the data is always realistic",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "share one database login across the company so setup is quicker for everyone",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "run a local instance, often in a container, separate from the shared test and production databases",
+          "correct": true
+        }
+      ],
+      "explanation": "A local or containerized DB lets you experiment without risking real data.",
+      "related_lesson": "1 - Databases in development process",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m04-q06",
+      "module_id": "m04",
+      "module_order": 4,
+      "module_slug": "bonus-databases",
+      "module_title": "Bonus - Databases",
+      "type": "mcq",
+      "question": "Which type of database fits 'friends of friends' queries in a social network best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A plain CSV file",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A time-series database",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A graph database",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A key-value store",
+          "correct": false
+        }
+      ],
+      "explanation": "Graph databases store relationships directly, so following connections several hops deep is fast.",
+      "related_lesson": "2 - Database Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q01",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "What is a build artifact?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Git tag on the release commit",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The source code files before the build tool compiles them",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A packaged, deployable output of your code, such as a JAR file or a .tgz package",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "The log file the application writes while it's running",
+          "correct": false
+        }
+      ],
+      "explanation": "Build tools compile, test and package code into one file you can store and deploy.",
+      "related_lesson": "1 - Introduction to Build Tools",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q02",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "Which file holds a Maven project's build configuration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "build.gradle",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "pom.xml",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "package.json",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Makefile.yml",
+          "correct": false
+        }
+      ],
+      "explanation": "Maven uses pom.xml, Gradle uses build.gradle (or build.gradle.kts), and npm uses package.json.",
+      "related_lesson": "10 - Common Concepts and Differences of Build Tools",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q03",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "By default, where does Gradle put the JAR it builds?",
+      "options": [
+        {
+          "id": "a",
+          "text": "target/",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "build/libs/",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "dist/",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "node_modules/",
+          "correct": false
+        }
+      ],
+      "explanation": "target/ is Maven's output folder; Gradle writes to build/libs/.",
+      "related_lesson": "6 - Build an Artifact",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q04",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "What is package-lock.json for?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It holds the npm registry login so CI can install private packages",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "It lists the files to exclude from the package",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It stops anyone on the team from editing package.json by accident",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It records the exact versions of every installed dependency so installs are reproducible",
+          "correct": true
+        }
+      ],
+      "explanation": "Committing the lockfile means CI and teammates install the same dependency tree.",
+      "related_lesson": "9 - Build JS Applications",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q05",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "How do you run a Java application packaged as app.jar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "javac app.jar",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "./app.jar --java",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "java -jar app.jar",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "mvn run app.jar",
+          "correct": false
+        }
+      ],
+      "explanation": "The JAR's manifest names the main class, so `java -jar` can start it.",
+      "related_lesson": "8 - Run the Application",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m05-q06",
+      "module_id": "m05",
+      "module_order": 5,
+      "module_slug": "build-tools",
+      "module_title": "4 - Build Tools and Package Manager Tools",
+      "type": "mcq",
+      "question": "Why might the final Docker image of a Java app not contain Maven at all?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The JAR compiles its own source code the first time the container starts",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Docker images are not allowed to contain build tools such as Maven or Gradle",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A multi-stage build runs Maven in a build stage and copies only the JAR into a slim runtime image",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Maven is already built into every official Java base image on Docker Hub",
+          "correct": false
+        }
+      ],
+      "explanation": "Leaving build tools out of the runtime image makes it smaller and gives attackers less to work with.",
+      "related_lesson": "12 - Build Tools & Docker",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m06-q01",
+      "module_id": "m06",
+      "module_order": 6,
+      "module_slug": "cloud-digitalocean",
+      "module_title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+      "type": "mcq",
+      "question": "With IaaS (for example a cloud VM), who manages the server's operating system?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Your end users install it the first time they log in",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Nobody, because cloud VMs don't have an operating system",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "You do; the provider runs the hardware, network and virtualization underneath",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "The provider patches and manages everything for you, including the operating system",
+          "correct": false
+        }
+      ],
+      "explanation": "IaaS gives you raw compute, so OS updates, firewalls and users are your job.",
+      "related_lesson": "1 - Intro to Cloud & IaaS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m06-q02",
+      "module_id": "m06",
+      "module_order": 6,
+      "module_slug": "cloud-digitalocean",
+      "module_title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+      "type": "mcq",
+      "question": "What is a DigitalOcean Droplet?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A virtual server (VM) you rent by the hour",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "A container image registry",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A managed database service you pay for by the hour",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A DNS record type",
+          "correct": false
+        }
+      ],
+      "explanation": "Droplets are DigitalOcean's name for its VMs.",
+      "related_lesson": "2 - Setup Server on DigitalOcean",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m06-q03",
+      "module_id": "m06",
+      "module_order": 6,
+      "module_slug": "cloud-digitalocean",
+      "module_title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+      "type": "mcq",
+      "question": "How do you copy app.jar from your laptop to a server over SSH?",
+      "options": [
+        {
+          "id": "a",
+          "text": "scp app.jar user@server-ip:/home/user/",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "ssh app.jar user@server-ip",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "git push user@server-ip app.jar",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "cp app.jar user@server-ip",
+          "correct": false
+        }
+      ],
+      "explanation": "scp copies files over an SSH connection, using the same keys you log in with.",
+      "related_lesson": "3 - Deploy and run application artifact on Droplet",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m06-q04",
+      "module_id": "m06",
+      "module_order": 6,
+      "module_slug": "cloud-digitalocean",
+      "module_title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+      "type": "mcq",
+      "question": "Your app is listening on port 8080 on a cloud server, but the browser can't reach it. What's the likely first fix?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allow inbound TCP 8080 in the server's or cloud provider's firewall",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Turn off SSH on the server",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Clear your browser cache and restart your laptop's browser",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Change the app to listen on port 22, which is always open",
+          "correct": false
+        }
+      ],
+      "explanation": "Cloud firewalls block most inbound ports by default; open only the ports you need.",
+      "related_lesson": "3 - Deploy and run application artifact on Droplet",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m06-q05",
+      "module_id": "m06",
+      "module_order": 6,
+      "module_slug": "cloud-digitalocean",
+      "module_title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+      "type": "mcq",
+      "question": "Why create a non-root user for day-to-day work on a new server?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non-root users get more CPU",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Root accounts can't run Java applications, so the app would fail to start",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Cloud providers lock the root account automatically after the first 24 hours",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It limits the damage from mistakes or a break-in; you use sudo only when you need admin rights",
+          "correct": true
+        }
+      ],
+      "explanation": "Least privilege applies to people too, not just services.",
+      "related_lesson": "4 - Create and configure a Linux user on a cloud server",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q01",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "What is the main job of an artifact repository manager?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monitor CPU and memory on servers",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Run your application's containers in production and restart them when they fail",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Replace Git as the place where your team's source code and history are kept",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Store, version and share build artifacts, and cache public package registries, in one place",
+          "correct": true
+        }
+      ],
+      "explanation": "One repository manager can serve Maven, npm, Docker and other formats to the whole team.",
+      "related_lesson": "1 - Intro to Artifact Repository Manager",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q02",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "What does a proxy repository in Nexus do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Combines several repositories behind one URL",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Stores the artifacts that your own team builds and uploads",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Forwards web traffic to your application",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Caches packages from a remote registry such as Maven Central or npmjs",
+          "correct": true
+        }
+      ],
+      "explanation": "The first download is fetched and cached; later requests are served locally.",
+      "related_lesson": "4 - Repository Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q03",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "What is a group repository in Nexus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A repository that only one group of users is allowed to read",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A backup copy of a hosted repository",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Several repositories combined behind one URL",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A repository that holds Docker images only",
+          "correct": false
+        }
+      ],
+      "explanation": "Clients point at one group URL, and Nexus searches the hosted and proxy repos inside it.",
+      "related_lesson": "4 - Repository Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q04",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "Which port does Nexus Repository listen on by default?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8080",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "443",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "9000",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "8081",
+          "correct": true
+        }
+      ],
+      "explanation": "Nexus uses 8081 by default, which avoids clashing with apps that commonly use 8080.",
+      "related_lesson": "2 - Install and Run Nexus on a cloud server",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q05",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "What is a blob store in Nexus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The database of user accounts",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A cache of recent search results that makes the Nexus UI faster",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "The storage location (a disk path or object storage) where Nexus keeps the actual binary files",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A special repository type that accepts only large binary files",
+          "correct": false
+        }
+      ],
+      "explanation": "Repositories hold the metadata; blob stores hold the bytes.",
+      "related_lesson": "7 - Blob Store",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m07-q06",
+      "module_id": "m07",
+      "module_order": 7,
+      "module_slug": "nexus",
+      "module_title": "6 - Artifact Repository Manager with Nexus",
+      "type": "mcq",
+      "question": "Why set up cleanup policies in Nexus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To delete old or unused components automatically so storage doesn't grow forever",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "To rotate admin passwords",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "To speed up uploads from Maven and Gradle builds",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "To lock repositories during deploys so nobody downloads half-uploaded files",
+          "correct": false
+        }
+      ],
+      "explanation": "Snapshots and old builds pile up fast; a cleanup task plus a compact task frees the space.",
+      "related_lesson": "9 - Cleanup Policies and Scheduled Tasks",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q01",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "What's the difference between a Docker image and a container?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They're the same thing with two names",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Images run on Linux and containers run on Windows",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "An image is a read-only template; a container is a running (or stopped) instance of it",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A container is the read-only template; an image is a running instance of it",
+          "correct": false
+        }
+      ],
+      "explanation": "You can start many containers from one image, each with its own writable layer.",
+      "related_lesson": "2 - Container vs Image",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q02",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "What does `docker run -d -p 8080:80 nginx` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Runs nginx in the background and maps port 80 on the host to port 8080 in the container",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Runs nginx in the foreground on port 8080 only",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Downloads nginx without starting it",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Runs nginx in the background and maps port 8080 on the host to port 80 in the container",
+          "correct": true
+        }
+      ],
+      "explanation": "-p takes host:container; -d means detached (background).",
+      "related_lesson": "5 - Main Docker Commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q03",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "How do you open a shell inside a running container?",
+      "options": [
+        {
+          "id": "a",
+          "text": "docker run -it <container> sh",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "docker attach --shell <container>",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "docker logs -f <container>",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "docker exec -it <container> sh",
+          "correct": true
+        }
+      ],
+      "explanation": "exec runs a new process in the existing container; run would start a brand-new container.",
+      "related_lesson": "6 - Debug Commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q04",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "What's the main difference between containers and virtual machines?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Containers can only run one per host",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Containers share the host's kernel; each VM runs its own full guest operating system",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "VMs start faster than containers",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Containers each include their own kernel; all VMs on a host share the host's kernel",
+          "correct": false
+        }
+      ],
+      "explanation": "Sharing the kernel makes containers lighter and quicker to start, with weaker isolation than VMs.",
+      "related_lesson": "3 - Docker vs. Virtual Machine",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q05",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "Your database data disappears every time you remove its container. What fixes that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mount a named volume at the database's data directory",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Add an EXPOSE line for the database port to the Dockerfile",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Run the container in the background with -d",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Always pull the image with the :latest tag",
+          "correct": false
+        }
+      ],
+      "explanation": "A container's writable layer is deleted with it; volumes live outside the container.",
+      "related_lesson": "13 - Docker Volumes - Persisting Data",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q06",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "In a Node.js Dockerfile, why copy package.json and install dependencies before copying the rest of the code?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The dependency layer stays cached and is rebuilt only when dependencies change",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "It stops node_modules from being created",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Copying files in that order makes the final image run as a non-root user",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Docker requires package.json to be the first file copied into any Node.js image",
+          "correct": false
+        }
+      ],
+      "explanation": "Docker reuses unchanged layers, so put the steps that change least often first.",
+      "related_lesson": "16 - Docker Best Practices",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m08-q07",
+      "module_id": "m08",
+      "module_order": 8,
+      "module_slug": "docker",
+      "module_title": "7 - Containers with Docker",
+      "type": "mcq",
+      "question": "In Docker Compose, how does one service reach another by default?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By its service name, on the network Compose creates for the project",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Services can't talk to each other without Kubernetes",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Only through the host machine's public IP and the published ports",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "By container ID, which you have to look up again after every restart",
+          "correct": false
+        }
+      ],
+      "explanation": "Compose adds DNS for each service name, so an app can connect to a host named `mongodb`, for example.",
+      "related_lesson": "9 - Docker Compose - Run multiple Docker containers",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q01",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "Which port does Jenkins use by default?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8081",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "8080",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "9090",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "3000",
+          "correct": false
+        }
+      ],
+      "explanation": "Jenkins serves its web UI on 8080 unless you change it.",
+      "related_lesson": "2 - Install Jenkins",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q02",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What is a Jenkinsfile?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A log file that Jenkins writes for each build of the project",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A pipeline definition kept in the project's own repository",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A plugin you install from the update center",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Jenkins' main configuration file on the controller",
+          "correct": false
+        }
+      ],
+      "explanation": "Keeping the pipeline in Git means it's versioned and reviewed like any other code.",
+      "related_lesson": "8 - Intro to Pipeline Job",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q03",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What's the correct nesting in a declarative Jenkinsfile?",
+      "options": [
+        {
+          "id": "a",
+          "text": "job > stage > tasks > run",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "pipeline > stages > stage > steps",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "pipeline > steps > stage > stages",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "stages > pipeline > steps > stage",
+          "correct": false
+        }
+      ],
+      "explanation": "A pipeline block holds stages, each stage holds steps, and agent sits at the pipeline (or stage) level.",
+      "related_lesson": "9 - Jenkinsfile Syntax",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q04",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What does a multibranch pipeline job do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Merges each branch into main automatically after a successful build",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Builds all branches together, one after another, inside one single job",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Creates a pipeline automatically for each branch that has a Jenkinsfile",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Lets only the main branch run pipelines",
+          "correct": false
+        }
+      ],
+      "explanation": "New branches are discovered automatically, and deleted branches have their jobs cleaned up.",
+      "related_lesson": "11 - Intro to Multibranch Pipeline",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q05",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What's the right way to use a Docker Hub password in a pipeline?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Store it as a Jenkins credential and inject it with withCredentials",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Put it in the job description",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Pass it as a plain string build parameter when starting the job",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Write it into the Jenkinsfile so the pipeline always has it",
+          "correct": false
+        }
+      ],
+      "explanation": "Credentials are stored encrypted and masked in the logs; Jenkinsfiles live in Git where everyone can read them.",
+      "related_lesson": "13 - Credentials in Jenkins",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q06",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What's the benefit of a Git webhook to Jenkins?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It runs the test suite on the developer's laptop before every push",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The Git server tells Jenkins about a push right away, so the build starts without polling",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "It replaces the Jenkinsfile with settings stored on the Git server",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It lets Jenkins push code changes back to the Git repository",
+          "correct": false
+        }
+      ],
+      "explanation": "Webhooks are faster and lighter than having Jenkins poll the repository on a timer.",
+      "related_lesson": "15 - Webhooks - Trigger Pipeline Jobs automatically",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m09-q07",
+      "module_id": "m09",
+      "module_order": 9,
+      "module_slug": "jenkins",
+      "module_title": "8 - Build Automation & CI/CD with Jenkins",
+      "type": "mcq",
+      "question": "What is a Jenkins shared library for?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Letting several users share one Jenkins login",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Reusing common pipeline code across many projects' Jenkinsfiles",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Sharing build artifacts like JAR files between different jobs",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Storing Docker images",
+          "correct": false
+        }
+      ],
+      "explanation": "Shared logic like 'build and push image' lives in one repo instead of being copied into every Jenkinsfile.",
+      "related_lesson": "14 - Jenkins Shared Library",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q01",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "What's the best practice for everyday work in a new AWS account?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Turn IAM off to avoid permission errors",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Use the root user for everything, since it can do the most",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Share one admin login across the whole team",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Use an identity with only the permissions you need, not the root user",
+          "correct": true
+        }
+      ],
+      "explanation": "Keep the root user for the few account-level tasks that require it, protected with MFA.",
+      "related_lesson": "3 - IAM - Manage Users, Roles and Permissions",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q02",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "How is an IAM role different from an IAM user?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A user is the same as a role, except that it's limited to a single region",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Roles can't have policies attached",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A role is assumed temporarily and hands out short-term credentials; a user is a long-term identity",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A role can only be used by people, while a user can only be used by AWS services",
+          "correct": false
+        }
+      ],
+      "explanation": "EC2 instances, Lambda functions and people can all assume roles.",
+      "related_lesson": "3 - IAM - Manage Users, Roles and Permissions",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q03",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "What is an Availability Zone?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Another name for an AWS region, used mainly in billing",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A billing group that collects the cost of related EC2 instances",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "One or more separate data centers in a region, isolated from failures in the other zones",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "The list of countries where AWS is allowed to serve customers",
+          "correct": false
+        }
+      ],
+      "explanation": "Spreading instances across AZs keeps the app up if one data center has trouble.",
+      "related_lesson": "4 - Regions & Availability Zones",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q04",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "How many IP addresses does the CIDR block 10.0.0.0/16 contain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "256",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "65,536",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "16",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "4,096",
+          "correct": false
+        }
+      ],
+      "explanation": "/16 leaves 32-16 = 16 bits for hosts, and 2^16 = 65,536.",
+      "related_lesson": "6 - CIDR Blocks explained",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q05",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "How do security groups differ from network ACLs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Security groups are stateful and attach to instances; NACLs are stateless and apply to subnets",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Both are stateless and attach only to VPCs",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Security groups control IAM permissions, not traffic",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Security groups are stateless and apply to subnets; NACLs are stateful and attach to instances",
+          "correct": false
+        }
+      ],
+      "explanation": "Stateful means return traffic is allowed automatically; with stateless NACLs you write rules for both directions.",
+      "related_lesson": "5 - VPC - Manage Private Network on AWS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q06",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "How do you log Docker in to Amazon ECR from the CLI?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nothing; ECR accepts pushes from any machine without a login",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Pipe `aws ecr get-login-password` into `docker login --username AWS --password-stdin <registry>`",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Run `aws ecr push --login` and let it handle the authentication",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Run `docker login` with your AWS console email and password",
+          "correct": false
+        }
+      ],
+      "explanation": "The command fetches a temporary token, which is valid for 12 hours.",
+      "related_lesson": "11 - ECR - Elastic Container Registry",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m10-q07",
+      "module_id": "m10",
+      "module_order": 10,
+      "module_slug": "aws",
+      "module_title": "9 - AWS Services",
+      "type": "mcq",
+      "question": "What makes a subnet 'public' in a VPC?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No security groups are attached to it",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Its name tag starts with the word 'public'",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It uses the 10.0.0.0/8 range",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Its route table has a route to an internet gateway",
+          "correct": true
+        }
+      ],
+      "explanation": "Instances in it also need a public IP to be reachable from the internet.",
+      "related_lesson": "5 - VPC - Manage Private Network on AWS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q01",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "What is the smallest unit you can deploy in Kubernetes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Node",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A Pod",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A container",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A Deployment",
+          "correct": false
+        }
+      ],
+      "explanation": "A Pod wraps one or more containers that share a network and storage.",
+      "related_lesson": "2 - Main Kubernetes Components",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q02",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "Which control-plane component stores the cluster's state?",
+      "options": [
+        {
+          "id": "a",
+          "text": "kube-scheduler",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "kubelet",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "kube-proxy",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "etcd",
+          "correct": true
+        }
+      ],
+      "explanation": "etcd is a key-value store; the API server is the only component that talks to it directly.",
+      "related_lesson": "3 - Kubernetes Architecture",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q03",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "Which Service type is reachable only from inside the cluster?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ClusterIP",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "LoadBalancer",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ExternalName",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "NodePort",
+          "correct": false
+        }
+      ],
+      "explanation": "ClusterIP is the default; NodePort and LoadBalancer also expose the Service outside the cluster.",
+      "related_lesson": "9 - Services - Connecting to Applications inside cluster",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q04",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "By default, how is data in a Kubernetes Secret protected?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It's hashed one way, so even the cluster can never read it back",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "It's encrypted with AES-256 automatically when the Secret is created",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It's stored on the developer's laptop, not in the cluster",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It's only base64-encoded, not encrypted, unless encryption at rest is turned on",
+          "correct": true
+        }
+      ],
+      "explanation": "Anyone who can read the Secret object can decode it, so lock it down with RBAC and enable encryption at rest.",
+      "related_lesson": "13 - ConfigMap & Secret Volume Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q05",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "When should you use a StatefulSet instead of a Deployment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When you want pods spread randomly across nodes",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "When pods don't need any storage and can be replaced freely",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "When each pod needs a stable name and its own persistent storage, as databases do",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Whenever an app needs to run more than three replicas at once",
+          "correct": false
+        }
+      ],
+      "explanation": "StatefulSet pods get ordered names like db-0 and db-1, and each keeps its own volume claim.",
+      "related_lesson": "14 - StatefulSet - Deploying Stateful Applications",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q06",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "A Deployment's image is in a private registry. What does the pod spec need?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An Ingress in front of the registry",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "An imagePullSecrets entry pointing to a docker-registry type Secret",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nothing; nodes can pull from any registry automatically",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A ConfigMap containing the registry password",
+          "correct": false
+        }
+      ],
+      "explanation": "The kubelet uses that Secret's credentials when it pulls the image.",
+      "related_lesson": "18 - Deploying Images in Kubernetes from private Docker repository",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q07",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "What is the Gateway API?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A replacement for the kube-apiserver that handles traffic for workloads",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The newer Kubernetes API for routing traffic into the cluster, split into GatewayClass, Gateway and route resources such as HTTPRoute",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A cloud load balancer that only works on AWS and is configured in the console",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A Helm chart that installs and configures the ingress-nginx controller",
+          "correct": false
+        }
+      ],
+      "explanation": "It splits responsibilities between infrastructure and app teams and is the project's recommended successor to Ingress.",
+      "related_lesson": "11 - Gateway API",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m11-q08",
+      "module_id": "m11",
+      "module_order": 11,
+      "module_slug": "kubernetes",
+      "module_title": "10 - Container Orchestration with Kubernetes",
+      "type": "mcq",
+      "question": "What's the difference between a Role and a ClusterRole in RBAC?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Role grants permissions within one namespace; a ClusterRole is cluster-wide or reusable across namespaces",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "A ClusterRole can only grant read access, never write access, anywhere",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "They're the same object; ClusterRole is just the older name for a Role",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A Role is for human users, while a ClusterRole can only be given to nodes",
+          "correct": false
+        }
+      ],
+      "explanation": "You attach them to users or service accounts with a RoleBinding or a ClusterRoleBinding.",
+      "related_lesson": "20 - Secure your cluster - Authorization with RBAC",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q01",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "In Amazon EKS, who runs the Kubernetes control plane?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Docker Hub",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "AWS",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Jenkins",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "You, on EC2 instances you create",
+          "correct": false
+        }
+      ],
+      "explanation": "EKS runs the API server and etcd for you across several AZs; you run the workloads.",
+      "related_lesson": "1 - Container Services on AWS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q02",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "How does ECS differ from EKS?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ECS runs standard Kubernetes; EKS runs AWS's own Docker Swarm variant",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "They're the same service under two names",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ECS is meant for databases, while EKS is meant for web applications",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ECS is AWS's own container orchestrator; EKS runs standard Kubernetes",
+          "correct": true
+        }
+      ],
+      "explanation": "Pick EKS when you want the Kubernetes API and its tools; ECS is simpler but specific to AWS.",
+      "related_lesson": "1 - Container Services on AWS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q03",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "What does an EKS Fargate profile do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Runs pods that match its namespace and labels on serverless Fargate capacity, with no EC2 nodes to manage",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Turns on autoscaling for the EC2 node groups in the cluster",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Stores the container images that the cluster's pods pull",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Creates a new VPC and subnets for the cluster's worker nodes",
+          "correct": false
+        }
+      ],
+      "explanation": "Fargate starts a right-sized micro-VM for each matching pod.",
+      "related_lesson": "4 - Create Fargate Profile for EKS Cluster",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q04",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "Which tool can create an EKS cluster with a single command?",
+      "options": [
+        {
+          "id": "a",
+          "text": "eksctl (`eksctl create cluster`)",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "docker (`docker cluster create`)",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "kubectl (`kubectl create cluster`)",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "helm (`helm install eks`)",
+          "correct": false
+        }
+      ],
+      "explanation": "eksctl creates the VPC, IAM roles, cluster and node group for you, using CloudFormation underneath.",
+      "related_lesson": "5 - Create EKS cluster with eksctl command line tool",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q05",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "When does the Cluster Autoscaler add a node?",
+      "options": [
+        {
+          "id": "a",
+          "text": "When pods are Pending because no node has room for them",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Whenever CPU on any node stays above 50%",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Every hour, on a fixed schedule set in the node group",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "When a developer runs kubectl apply",
+          "correct": false
+        }
+      ],
+      "explanation": "It looks at scheduling failures and resizes the node group; it removes nodes that sit underused.",
+      "related_lesson": "3 - Configure Autoscaling in EKS cluster",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m12-q06",
+      "module_id": "m12",
+      "module_order": 12,
+      "module_slug": "eks",
+      "module_title": "11 - Kubernetes on AWS - EKS",
+      "type": "mcq",
+      "question": "How do you point your local kubectl at an EKS cluster?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Copy the cluster's etcd data and certificates to your laptop",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "`eksctl ssh <cluster>`",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "`kubectl login eks --cluster <cluster> --region <region>`",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "`aws eks update-kubeconfig --name <cluster> --region <region>`",
+          "correct": true
+        }
+      ],
+      "explanation": "It writes a kubeconfig entry that gets tokens from your AWS credentials.",
+      "related_lesson": "2 - Create EKS cluster with AWS Management Console",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q01",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "What does `terraform plan` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Applies every change immediately and then prints a summary",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Shows the changes Terraform would make, without making them",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Downloads the providers and sets up the backend",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Deletes all resources in the state",
+          "correct": false
+        }
+      ],
+      "explanation": "Review the plan, then run apply. In CI you can save the plan with -out and apply exactly that file.",
+      "related_lesson": "6 - Terraform commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q02",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "What's the difference between a resource and a data source?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A data source creates and manages infrastructure; a resource only reads information about what already exists",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "They're identical in behavior; 'data source' is just the older name for a resource",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Resources are used with AWS, while data sources are used with every other cloud provider",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A resource creates and manages infrastructure; a data source only reads information about something that already exists",
+          "correct": true
+        }
+      ],
+      "explanation": "For example, a data source can look up an existing VPC or the latest AMI so your resources can use it.",
+      "related_lesson": "4 - Resources & Data Sources",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q03",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "Why keep Terraform state in a remote backend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remote state lets terraform plan skip calling the provider, so it runs much faster",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "So the whole team shares one state file, with locking, instead of separate copies on each laptop",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Remote state removes the need to download providers on each machine",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Terraform refuses to run with local state once more than one resource exists",
+          "correct": false
+        }
+      ],
+      "explanation": "A shared state plus locking stops two people from applying conflicting changes at once.",
+      "related_lesson": "25 - Remote State in Terraform",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q04",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "With the S3 backend on current Terraform versions, what's the recommended way to lock state?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commit .terraform.lock.hcl, which locks the state",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A DynamoDB table is required and is the only option",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Set `use_lockfile = true` to use an S3-native lock file",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "S3 state can't be locked",
+          "correct": false
+        }
+      ],
+      "explanation": "S3-native locking is generally available since Terraform 1.11, and DynamoDB-based locking is deprecated. .terraform.lock.hcl pins provider versions, not state.",
+      "related_lesson": "25 - Remote State in Terraform",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q05",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "How do you set the Terraform variable `region` with an environment variable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "export TERRAFORM_REGION=us-east-1",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "export TF_VAR_region=us-east-1",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "export TF_region=us-east-1",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "export var.region=us-east-1",
+          "correct": false
+        }
+      ],
+      "explanation": "Terraform reads any environment variable named TF_VAR_<name> as the value of variable <name>.",
+      "related_lesson": "10 - Environment Variables in Terraform",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q06",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "How does HashiCorp's guidance describe provisioners such as remote-exec?",
+      "options": [
+        {
+          "id": "a",
+          "text": "As a last resort; prefer user_data, prebuilt images or a configuration tool",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "As a required block inside every aws_instance resource",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "As the main, recommended way to configure software on every server",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "As a faster replacement for terraform apply",
+          "correct": false
+        }
+      ],
+      "explanation": "Terraform can't plan or track what a provisioner script does, so failures are harder to recover from.",
+      "related_lesson": "15 - Provisioners in Terraform",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m13-q07",
+      "module_id": "m13",
+      "module_order": 13,
+      "module_slug": "terraform",
+      "module_title": "12 - Infrastructure as Code with Terraform",
+      "type": "mcq",
+      "question": "What does `terraform init` do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shows a preview of the changes it would make",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Formats your .tf files",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Creates every resource in the configuration",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Downloads the providers and modules and sets up the backend",
+          "correct": true
+        }
+      ],
+      "explanation": "Run it in each new working directory and again after changing providers, modules or the backend.",
+      "related_lesson": "6 - Terraform commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q01",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "In Python 3, what does `3 / 2` return?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.5, a float",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "2, an int",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "'1.5', a string",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "1, an int",
+          "correct": false
+        }
+      ],
+      "explanation": "/ always does true division and returns a float; // does floor division (3 // 2 == 1).",
+      "related_lesson": "5 - Strings and Number Data Types",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q02",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "`age = input('Age? ')` followed by `age + 1` raises an error. Why?",
+      "options": [
+        {
+          "id": "a",
+          "text": "input() always returns a string, so you need int(age) first",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "input() returns None until the user presses Enter twice",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Variables named age are reserved",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "+ only works on floats",
+          "correct": false
+        }
+      ],
+      "explanation": "Convert input explicitly, and wrap the conversion in try/except in case the user types something that isn't a number.",
+      "related_lesson": "8 - Accepting User Input",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q03",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "What does `set([1, 2, 2, 3])` give you?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 2, 3)",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "{1, 2, 2, 3}",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 2, 3]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "{1, 2, 3}",
+          "correct": true
+        }
+      ],
+      "explanation": "A set keeps only unique values and has no guaranteed order.",
+      "related_lesson": "14 - Sets",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q04",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "Why might you use `d.get('key')` instead of `d['key']`?",
+      "options": [
+        {
+          "id": "a",
+          "text": "get is the only way to read values from nested dictionaries",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "d['key'] only works when the keys are numbers, not strings",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "get makes the dictionary read-only while you're reading it",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "get returns None or a default instead of raising KeyError",
+          "correct": true
+        }
+      ],
+      "explanation": "d.get('key', 'fallback') lets you choose the default value.",
+      "related_lesson": "16 - Dictionary Data Type",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q05",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "In a try/except block, when does the code under except run?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only when the try block succeeds",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Before the try block, to set things up",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Only when the try block raises a matching exception",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Always, right after the try block finishes",
+          "correct": false
+        }
+      ],
+      "explanation": "Use else for code that should run on success and finally for code that should always run.",
+      "related_lesson": "10 - Error Handling with Try-Except",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q06",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "Where does `pip install requests` download the package from by default?",
+      "options": [
+        {
+          "id": "a",
+          "text": "GitHub releases",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The Python standard library",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "npm",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "PyPI, the Python Package Index",
+          "correct": true
+        }
+      ],
+      "explanation": "Install packages into a virtual environment so each project's dependencies stay separate.",
+      "related_lesson": "19 - Packages, PyPI and pip",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m14-q07",
+      "module_id": "m14",
+      "module_order": 14,
+      "module_slug": "python-basics",
+      "module_title": "13 - Programming Basics with Python",
+      "type": "mcq",
+      "question": "What does `__init__` do in a Python class?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It runs when a new object is created and sets its starting attributes",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "It turns the class into a module",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It deletes the object and frees memory when the program ends",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It imports the class from another file in the same package",
+          "correct": false
+        }
+      ],
+      "explanation": "self refers to the object being created, for example self.name = name.",
+      "related_lesson": "21 - OOP: Classes and Objects",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q01",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "What is Boto3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A Terraform provider written in Python",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A Python web framework",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "The AWS SDK for Python",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "A tool for building Docker images",
+          "correct": false
+        }
+      ],
+      "explanation": "It lets Python scripts call AWS services, for example ec2 = boto3.client('ec2').",
+      "related_lesson": "1 - Introduction to Boto Library (AWS SDK for Python)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q02",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "Where does Boto3 look for AWS credentials?",
+      "options": [
+        {
+          "id": "a",
+          "text": "In the same places as the AWS CLI, such as environment variables and ~/.aws/credentials",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "In the browser's saved passwords",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Only in a file named boto.cfg that sits inside your project folder",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Hard-coded in the script's source code, which Boto3 requires",
+          "correct": false
+        }
+      ],
+      "explanation": "On AWS compute, an attached IAM role is picked up automatically.",
+      "related_lesson": "2 - Install Boto3 and connect to AWS",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q03",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "When does Python make more sense than Terraform for AWS automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whenever you need a state file, because Python keeps one just like Terraform",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Always, because Python is a full programming language and Terraform isn't",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "For custom logic such as scheduled health checks or cleanups; Terraform is for declaring infrastructure and tracking its state",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Only for EC2, because Terraform can't create EC2 instances at all",
+          "correct": false
+        }
+      ],
+      "explanation": "Terraform manages what should exist; scripts handle operational jobs that react to the current situation.",
+      "related_lesson": "4 - Terraform vs Python - understand when to use which tool",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q04",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "An EC2 instance's system status check is failing. What does that usually mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Your IAM user has no permission to describe the instance",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Your application returned HTTP 500 errors to the health check",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "There's a problem with AWS's underlying host or network, fixed by AWS or by stopping and starting the instance",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "The instance's disk is full of your logs",
+          "correct": false
+        }
+      ],
+      "explanation": "Instance status checks cover problems inside your instance; system checks cover the hardware it runs on.",
+      "related_lesson": "5 - Health Check: EC2 Status Checks",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q05",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "With the third-party `schedule` library, how do you run job() every 5 minutes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "`cron.every(5).do(job)` from the standard library",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "`time.sleep(300, job)`",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "`schedule.run(job, '5m')`, which keeps running on its own with no loop",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "`schedule.every(5).minutes.do(job)`, plus a loop that calls `schedule.run_pending()`",
+          "correct": true
+        }
+      ],
+      "explanation": "The library only runs jobs when run_pending() is called, so the script keeps a small loop going.",
+      "related_lesson": "6 - Write a Scheduled Task in Python",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q06",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "How should a script clean up old EBS snapshots safely?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delete every snapshot in the region that's older than a week",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Delete public snapshots owned by other accounts",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sort by size and delete the smallest snapshots first until enough space is free",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "List only your own snapshots (OwnerIds=['self']), sort them by StartTime, keep the newest few and delete the rest",
+          "correct": true
+        }
+      ],
+      "explanation": "Without OwnerIds=['self'] the list includes public snapshots, so always filter first.",
+      "related_lesson": "10 - Automate cleanup of old Snapshots",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m15-q07",
+      "module_id": "m15",
+      "module_order": 15,
+      "module_slug": "python-automation",
+      "module_title": "14 - Automation with Python",
+      "type": "mcq",
+      "question": "What's a sensible way to send an alert email from a Python script?",
+      "options": [
+        {
+          "id": "a",
+          "text": "smtplib with an SMTP server, using an app password read from an environment variable",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "requests.get() on your webmail inbox URL with the alert text as a parameter",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "print() the alert so the email provider picks it up",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "smtplib with your main email password pasted into the script",
+          "correct": false
+        }
+      ],
+      "explanation": "Keep secrets out of the code, and prefer app passwords over your real login.",
+      "related_lesson": "14 - Website Monitoring 2: Automated Email Notification",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q01",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "How does Ansible reach the servers it manages?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Through the cloud provider's console",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A permanent Ansible agent must be installed and running on every server",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Only through a web UI that Ansible installs on each managed server",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "It's agentless: it connects over SSH and needs Python on the targets for most modules",
+          "correct": true
+        }
+      ],
+      "explanation": "No agent means nothing extra to install and maintain on the managed servers.",
+      "related_lesson": "1 - Introduction to Ansible",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q02",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "What is an Ansible inventory?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The playbook's list of tasks",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A log of past playbook runs",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A list of the hosts Ansible manages, organized into groups",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "The list of modules installed on the Ansible control node",
+          "correct": false
+        }
+      ],
+      "explanation": "Inventories can be static files (INI or YAML) or built dynamically by a plugin.",
+      "related_lesson": "4 - Ansible Inventory and Ansible ad-hoc commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q03",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "Which ad-hoc command checks that Ansible can reach every host?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ansible-playbook ping all",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "ssh all ping",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ansible all -i hosts -m ping",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "ansible ping --all-hosts",
+          "correct": false
+        }
+      ],
+      "explanation": "The ping module checks the SSH login and Python on each host; it isn't a network ICMP ping.",
+      "related_lesson": "4 - Ansible Inventory and Ansible ad-hoc commands",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q04",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "What does it mean that Ansible tasks are idempotent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Running the same playbook again changes nothing if the system is already in the desired state",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "All tasks in a playbook always run in parallel on each host",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Each task can only ever run once per host, then it's skipped forever",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A playbook can't be run twice on the same host",
+          "correct": false
+        }
+      ],
+      "explanation": "Modules check the current state first and report 'ok' rather than 'changed' when there's nothing to do.",
+      "related_lesson": "7 - Introduction to Playbooks",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q05",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "Which kind of variable has the highest precedence in Ansible?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Variables in a vars_files file",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Extra vars passed with -e on the command line",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Inventory group_vars",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Role defaults (defaults/main.yml)",
+          "correct": false
+        }
+      ],
+      "explanation": "Role defaults are the lowest priority and extra vars always win.",
+      "related_lesson": "12 - Ansible Variables - make your Playbook customizable",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q06",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "What is an Ansible role?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A permission level assigned to host groups in the inventory file",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Another name for a single task",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A user account that Ansible creates on each managed host to run tasks",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A standard folder layout (tasks, handlers, templates, defaults and more) that bundles reusable automation",
+          "correct": true
+        }
+      ],
+      "explanation": "Roles make automation easy to share and reuse; you can create the skeleton with `ansible-galaxy role init`.",
+      "related_lesson": "24 - Ansible Roles - Make your Ansible content more reusable and modular",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m16-q07",
+      "module_id": "m16",
+      "module_order": 16,
+      "module_slug": "ansible",
+      "module_title": "15 - Configuration Management with Ansible",
+      "type": "mcq",
+      "question": "How does a dynamic inventory for AWS find your EC2 servers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Terraform sends the new IP addresses to Ansible after each apply",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "You paste each new server's IP address into the hosts file by hand",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "The amazon.aws.aws_ec2 inventory plugin asks AWS for the current instances",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ansible scans the whole internet for open SSH ports",
+          "correct": false
+        }
+      ],
+      "explanation": "It can also group hosts by tags, so new servers are picked up automatically.",
+      "related_lesson": "19 - Dynamic Inventory for EC2 Servers",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q01",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "How does Prometheus mainly collect metrics?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It reads the applications' log files line by line",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "It queries the apps' databases directly",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "It pulls (scrapes) HTTP /metrics endpoints on a schedule",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Apps push every metric to it as soon as the value changes",
+          "correct": false
+        }
+      ],
+      "explanation": "Targets expose their current values, and Prometheus scrapes them at each interval.",
+      "related_lesson": "1 - Introduction to Monitoring with Prometheus",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q02",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What is a Prometheus exporter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A backup tool that copies Prometheus data to object storage",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "A plugin that sends firing alerts to Slack channels",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A tool that exports Grafana dashboards to PDF reports",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A helper that exposes another system's metrics (such as Redis or a Linux host) in Prometheus format",
+          "correct": true
+        }
+      ],
+      "explanation": "Examples are node_exporter for host metrics and redis_exporter for Redis.",
+      "related_lesson": "12 - Monitor Third-Party Applications",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q03",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What does Alertmanager do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It evaluates the PromQL alert rules and decides when they fire",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "It draws the dashboards that show alert history",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Groups, de-duplicates, silences and routes alerts to receivers such as email",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "It stores the scraped metrics for long-term querying",
+          "correct": false
+        }
+      ],
+      "explanation": "Prometheus evaluates the rules and fires alerts; Alertmanager decides who gets notified and how.",
+      "related_lesson": "9 - Introduction to Alertmanager",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q04",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What does `rate(http_requests_total[5m])` return?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The number of requests in the very last second",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The per-second average increase of the counter over the last 5 minutes",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "The total number of requests made since the counter was created",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "The highest per-second request count seen in the last 5 minutes",
+          "correct": false
+        }
+      ],
+      "explanation": "Use rate() on counters; graphing the raw counter just shows an ever-rising line.",
+      "related_lesson": "3 - Data Visualization with Prometheus UI",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q05",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What's the difference between a counter and a gauge?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They're identical apart from the name",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Counters store text values and gauges store numeric values",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A gauge only goes up (or resets to zero); a counter can go up and down",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A counter only goes up (or resets to zero); a gauge can go up and down",
+          "correct": true
+        }
+      ],
+      "explanation": "Requests served is a counter; memory in use is a gauge.",
+      "related_lesson": "15 - Collect & Expose Metrics with Prometheus Client Library (Monitor own App - Part 1)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q06",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What does `for: 5m` mean in an alerting rule?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The alert closes itself automatically after 5 minutes",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The condition must stay true for 5 minutes before the alert fires",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "The rule is checked only once every 5 minutes",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "The alert notification repeats every 5 minutes until someone silences it",
+          "correct": false
+        }
+      ],
+      "explanation": "Until then the alert sits in the 'pending' state, which filters out short spikes.",
+      "related_lesson": "5 - Alert Rules in Prometheus",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m17-q07",
+      "module_id": "m17",
+      "module_order": 17,
+      "module_slug": "prometheus",
+      "module_title": "16 - Monitoring with Prometheus",
+      "type": "mcq",
+      "question": "What's a common way to install Prometheus, Grafana and Alertmanager together in Kubernetes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "kubectl create prometheus",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "The kube-prometheus-stack Helm chart",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A single docker run command on your laptop",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "The Jenkins Prometheus plugin",
+          "correct": false
+        }
+      ],
+      "explanation": "The chart installs the Prometheus Operator, Prometheus, Alertmanager, Grafana and default dashboards and rules.",
+      "related_lesson": "2 - Install Prometheus Stack in Kubernetes",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q01",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "What is an ATS in a job search?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An AWS service that matches cloud engineers to job openings",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "An applicant tracking system that stores and filters resumes, often by keywords",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "A coding test platform that recruiters use to screen candidates",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A certificate that most companies require for DevOps jobs",
+          "correct": false
+        }
+      ],
+      "explanation": "Clear headings and the posting's own keywords help your resume get through it.",
+      "related_lesson": "8 - How to Beat the Robot That's Rejecting Your Resume (Resume Building Tips)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q02",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "Which resume bullet is strongest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Familiar with many DevOps tools, including Jenkins, Docker and Kubernetes",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Hard-working team player who learns new tools quickly",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Responsible for CI/CD pipelines and related DevOps tasks",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Built a Jenkins pipeline that cut deploy time from about an hour to 10 minutes",
+          "correct": true
+        }
+      ],
+      "explanation": "Specific actions with measurable results beat lists of duties and adjectives.",
+      "related_lesson": "8 - How to Beat the Robot That's Rejecting Your Resume (Resume Building Tips)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q03",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "An interviewer asks how you'd debug a pod stuck in CrashLoopBackOff. What's the best approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Talk through your steps out loud: describe the pod, read its logs including the previous run, then check config and resources",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Say you'd delete the cluster and rebuild it, since that fixes most problems",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Give the shortest possible answer, such as 'check the logs', to save time",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Say you'd escalate to a senior engineer straight away without looking yourself",
+          "correct": false
+        }
+      ],
+      "explanation": "Interviewers want to see how you reason, not just the final answer.",
+      "related_lesson": "7 - Interview Like a Pro — 6 Strategies That Actually Work",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q04",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "What should you do before talking numbers in a salary negotiation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tell them your current salary right away",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Research the market range for the role, level and location",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Accept the first offer quickly so you look easy to work with",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Ask for double the offer without any data to back it up",
+          "correct": false
+        }
+      ],
+      "explanation": "Data on the market range lets you anchor the conversation with confidence.",
+      "related_lesson": "4 - How to Negotiate Your Salary (Without Feeling Weird About It)",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q05",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "What's the most convincing portfolio for a junior DevOps candidate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Public repos with working pipelines and infrastructure code, each with a README explaining the design",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Screenshots of every course completion page and certificate you've earned",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "A private repo with all your projects that nobody else can see",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "A personal website with a long list of the tool logos you've used",
+          "correct": false
+        }
+      ],
+      "explanation": "Reviewers can run and read real projects, and the README shows you can explain your choices.",
+      "related_lesson": "5 - Personal Branding for Engineers — But Not the Cringe Kind",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    },
+    {
+      "id": "m18-q06",
+      "module_id": "m18",
+      "module_order": 18,
+      "module_slug": "career-hub",
+      "module_title": "17 - DevOps Career Hub (Bonus Lectures)",
+      "type": "mcq",
+      "question": "What's a good way to use AI tools to prepare for interviews?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Run mock interviews and quizzes with it, then check its answers against official docs",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ask it for model answers and memorize them word for word",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Skip preparing, since AI tools will handle most of the job anyway",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Have it listen and suggest answers live during the interview",
+          "correct": false
+        }
+      ],
+      "explanation": "AI is a good sparring partner but can be confidently wrong, so verify anything technical.",
+      "related_lesson": "2 - How to Use AI to Ace Your Next Job Interview",
+      "origin": "hub",
+      "review_note": "Atlas review 2026-11-25: original wording, written from lesson titles + general DevOps knowledge; current-fact items checked against official docs"
+    }
+  ]
+}

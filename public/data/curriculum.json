@@ -1,0 +1,3055 @@
+{
+ "schema": 1,
+ "source": "outline.md (titles and published lengths only)",
+ "courseUrl": "https://techworld-with-nana.teachable.com/courses/enrolled/1108792",
+ "totals": {
+  "items": 310,
+  "timed": 275,
+  "seconds": 240821
+ },
+ "phases": [
+  {
+   "id": 0,
+   "title": "Start"
+  },
+  {
+   "id": 1,
+   "title": "Pre-Requisites"
+  },
+  {
+   "id": 2,
+   "title": "Fundamentals"
+  },
+  {
+   "id": 3,
+   "title": "Core"
+  },
+  {
+   "id": 4,
+   "title": "Advanced"
+  },
+  {
+   "id": 5,
+   "title": "Wrap-up"
+  }
+ ],
+ "sections": [
+  {
+   "id": "m0",
+   "order": 0,
+   "title": "0 - Getting Started with the Bootcamp - IMPORTANT notes!",
+   "type": "module",
+   "phase": 0,
+   "itemIds": [
+    "m0-00",
+    "m0-01",
+    "m0-02",
+    "m0-03",
+    "m0-04",
+    "m0-05",
+    "m0-06"
+   ]
+  },
+  {
+   "id": "p1-enter",
+   "order": 1,
+   "title": "Entering Learning Phase 1 - DevOps Pre-Requisites",
+   "type": "marker",
+   "phase": 1,
+   "itemIds": [
+    "p1-enter-00"
+   ]
+  },
+  {
+   "id": "m1",
+   "order": 2,
+   "title": "1 - Introduction to DevOps",
+   "type": "module",
+   "phase": 1,
+   "itemIds": [
+    "m1-00",
+    "m1-01"
+   ]
+  },
+  {
+   "id": "m2",
+   "order": 3,
+   "title": "2 - Operating Systems & Linux Basics",
+   "type": "module",
+   "phase": 1,
+   "itemIds": [
+    "m2-00",
+    "m2-01",
+    "m2-02",
+    "m2-03",
+    "m2-04",
+    "m2-05",
+    "m2-06",
+    "m2-07",
+    "m2-08",
+    "m2-09",
+    "m2-10",
+    "m2-11",
+    "m2-12",
+    "m2-13",
+    "m2-14",
+    "m2-15",
+    "m2-16",
+    "m2-17",
+    "m2-18"
+   ]
+  },
+  {
+   "id": "m3",
+   "order": 4,
+   "title": "3 - Version Control with Git",
+   "type": "module",
+   "phase": 1,
+   "itemIds": [
+    "m3-00",
+    "m3-01",
+    "m3-02",
+    "m3-03",
+    "m3-04",
+    "m3-05",
+    "m3-06",
+    "m3-07",
+    "m3-08",
+    "m3-09",
+    "m3-10",
+    "m3-11",
+    "m3-12",
+    "m3-13",
+    "m3-14",
+    "m3-15",
+    "m3-16",
+    "m3-17"
+   ]
+  },
+  {
+   "id": "mdb",
+   "order": 5,
+   "title": "Bonus - Databases",
+   "type": "module",
+   "phase": 1,
+   "itemIds": [
+    "mdb-00",
+    "mdb-01",
+    "mdb-02"
+   ]
+  },
+  {
+   "id": "m4",
+   "order": 6,
+   "title": "4 - Build Tools and Package Manager Tools",
+   "type": "module",
+   "phase": 1,
+   "itemIds": [
+    "m4-00",
+    "m4-01",
+    "m4-02",
+    "m4-03",
+    "m4-04",
+    "m4-05",
+    "m4-06",
+    "m4-07",
+    "m4-08",
+    "m4-09",
+    "m4-10",
+    "m4-11",
+    "m4-12",
+    "m4-13",
+    "m4-14"
+   ]
+  },
+  {
+   "id": "p2-enter",
+   "order": 7,
+   "title": "Entering Learning Phase 2 - DevOps Fundamentals",
+   "type": "marker",
+   "phase": 2,
+   "itemIds": [
+    "p2-enter-00",
+    "p2-enter-01"
+   ]
+  },
+  {
+   "id": "m5",
+   "order": 8,
+   "title": "5 - Cloud & Infrastructure as Service Basics with DigitalOcean",
+   "type": "module",
+   "phase": 2,
+   "itemIds": [
+    "m5-00",
+    "m5-01",
+    "m5-02",
+    "m5-03",
+    "m5-04",
+    "m5-05"
+   ]
+  },
+  {
+   "id": "m6",
+   "order": 9,
+   "title": "6 - Artifact Repository Manager with Nexus",
+   "type": "module",
+   "phase": 2,
+   "itemIds": [
+    "m6-00",
+    "m6-01",
+    "m6-02",
+    "m6-03",
+    "m6-04",
+    "m6-05",
+    "m6-06",
+    "m6-07",
+    "m6-08",
+    "m6-09",
+    "m6-10"
+   ]
+  },
+  {
+   "id": "m7",
+   "order": 10,
+   "title": "7 - Containers with Docker",
+   "type": "module",
+   "phase": 2,
+   "itemIds": [
+    "m7-00",
+    "m7-01",
+    "m7-02",
+    "m7-03",
+    "m7-04",
+    "m7-05",
+    "m7-06",
+    "m7-07",
+    "m7-08",
+    "m7-09",
+    "m7-10",
+    "m7-11",
+    "m7-12",
+    "m7-13",
+    "m7-14",
+    "m7-15",
+    "m7-16",
+    "m7-17"
+   ]
+  },
+  {
+   "id": "p3-enter",
+   "order": 11,
+   "title": "Entering Learning Phase 3 - DevOps Core",
+   "type": "marker",
+   "phase": 3,
+   "itemIds": [
+    "p3-enter-00",
+    "p3-enter-01"
+   ]
+  },
+  {
+   "id": "m8",
+   "order": 12,
+   "title": "8 - Build Automation & CI/CD with Jenkins",
+   "type": "module",
+   "phase": 3,
+   "itemIds": [
+    "m8-00",
+    "m8-01",
+    "m8-02",
+    "m8-03",
+    "m8-04",
+    "m8-05",
+    "m8-06",
+    "m8-07",
+    "m8-08",
+    "m8-09",
+    "m8-10",
+    "m8-11",
+    "m8-12",
+    "m8-13",
+    "m8-14",
+    "m8-15",
+    "m8-16",
+    "m8-17",
+    "m8-18"
+   ]
+  },
+  {
+   "id": "m9",
+   "order": 13,
+   "title": "9 - AWS Services",
+   "type": "module",
+   "phase": 3,
+   "itemIds": [
+    "m9-00",
+    "m9-01",
+    "m9-02",
+    "m9-03",
+    "m9-04",
+    "m9-05",
+    "m9-06",
+    "m9-07",
+    "m9-08",
+    "m9-09",
+    "m9-10",
+    "m9-11",
+    "m9-12",
+    "m9-13",
+    "m9-14",
+    "m9-15",
+    "m9-16"
+   ]
+  },
+  {
+   "id": "m10",
+   "order": 14,
+   "title": "10 - Container Orchestration with Kubernetes",
+   "type": "module",
+   "phase": 3,
+   "itemIds": [
+    "m10-00",
+    "m10-01",
+    "m10-02",
+    "m10-03",
+    "m10-04",
+    "m10-05",
+    "m10-06",
+    "m10-07",
+    "m10-08",
+    "m10-09",
+    "m10-10",
+    "m10-11",
+    "m10-12",
+    "m10-13",
+    "m10-14",
+    "m10-15",
+    "m10-16",
+    "m10-17",
+    "m10-18",
+    "m10-19",
+    "m10-20",
+    "m10-21",
+    "m10-22",
+    "m10-23",
+    "m10-24",
+    "m10-25",
+    "m10-26"
+   ]
+  },
+  {
+   "id": "m11",
+   "order": 15,
+   "title": "11 - Kubernetes on AWS - EKS",
+   "type": "module",
+   "phase": 3,
+   "itemIds": [
+    "m11-00",
+    "m11-01",
+    "m11-02",
+    "m11-03",
+    "m11-04",
+    "m11-05",
+    "m11-06",
+    "m11-07",
+    "m11-08",
+    "m11-09",
+    "m11-10",
+    "m11-11"
+   ]
+  },
+  {
+   "id": "p4-enter",
+   "order": 16,
+   "title": "Entering Learning Phase 4 - DevOps Advanced",
+   "type": "marker",
+   "phase": 4,
+   "itemIds": [
+    "p4-enter-00",
+    "p4-enter-01"
+   ]
+  },
+  {
+   "id": "m12",
+   "order": 17,
+   "title": "12 - Infrastructure as Code with Terraform",
+   "type": "module",
+   "phase": 4,
+   "itemIds": [
+    "m12-00",
+    "m12-01",
+    "m12-02",
+    "m12-03",
+    "m12-04",
+    "m12-05",
+    "m12-06",
+    "m12-07",
+    "m12-08",
+    "m12-09",
+    "m12-10",
+    "m12-11",
+    "m12-12",
+    "m12-13",
+    "m12-14",
+    "m12-15",
+    "m12-16",
+    "m12-17",
+    "m12-18",
+    "m12-19",
+    "m12-20",
+    "m12-21",
+    "m12-22",
+    "m12-23",
+    "m12-24",
+    "m12-25",
+    "m12-26",
+    "m12-27"
+   ]
+  },
+  {
+   "id": "m13",
+   "order": 18,
+   "title": "13 - Programming Basics with Python",
+   "type": "module",
+   "phase": 4,
+   "itemIds": [
+    "m13-00",
+    "m13-01",
+    "m13-02",
+    "m13-03",
+    "m13-04",
+    "m13-05",
+    "m13-06",
+    "m13-07",
+    "m13-08",
+    "m13-09",
+    "m13-10",
+    "m13-11",
+    "m13-12",
+    "m13-13",
+    "m13-14",
+    "m13-15",
+    "m13-16",
+    "m13-17",
+    "m13-18",
+    "m13-19",
+    "m13-20",
+    "m13-21",
+    "m13-22",
+    "m13-23"
+   ]
+  },
+  {
+   "id": "m14",
+   "order": 19,
+   "title": "14 - Automation with Python",
+   "type": "module",
+   "phase": 4,
+   "itemIds": [
+    "m14-00",
+    "m14-01",
+    "m14-02",
+    "m14-03",
+    "m14-04",
+    "m14-05",
+    "m14-06",
+    "m14-07",
+    "m14-08",
+    "m14-09",
+    "m14-10",
+    "m14-11",
+    "m14-12",
+    "m14-13",
+    "m14-14",
+    "m14-15",
+    "m14-16",
+    "m14-17"
+   ]
+  },
+  {
+   "id": "m15",
+   "order": 20,
+   "title": "15 - Configuration Management with Ansible",
+   "type": "module",
+   "phase": 4,
+   "itemIds": [
+    "m15-00",
+    "m15-01",
+    "m15-02",
+    "m15-03",
+    "m15-04",
+    "m15-05",
+    "m15-06",
+    "m15-07",
+    "m15-08",
+    "m15-09",
+    "m15-10",
+    "m15-11",
+    "m15-12",
+    "m15-13",
+    "m15-14",
+    "m15-15",
+    "m15-16",
+    "m15-17",
+    "m15-18",
+    "m15-19",
+    "m15-20",
+    "m15-21",
+    "m15-22",
+    "m15-23",
+    "m15-24",
+    "m15-25"
+   ]
+  },
+  {
+   "id": "m16",
+   "order": 21,
+   "title": "16 - Monitoring with Prometheus",
+   "type": "module",
+   "phase": 4,
+   "itemIds": [
+    "m16-00",
+    "m16-01",
+    "m16-02",
+    "m16-03",
+    "m16-04",
+    "m16-05",
+    "m16-06",
+    "m16-07",
+    "m16-08",
+    "m16-09",
+    "m16-10",
+    "m16-11",
+    "m16-12",
+    "m16-13",
+    "m16-14",
+    "m16-15",
+    "m16-16",
+    "m16-17"
+   ]
+  },
+  {
+   "id": "p4-complete",
+   "order": 22,
+   "title": "Completing Learning Phase 4 - DevOps Advanced",
+   "type": "marker",
+   "phase": 5,
+   "itemIds": [
+    "p4-complete-00"
+   ]
+  },
+  {
+   "id": "congrats",
+   "order": 23,
+   "title": "Congratulations! :)",
+   "type": "marker",
+   "phase": 5,
+   "itemIds": [
+    "congrats-00",
+    "congrats-01",
+    "congrats-02"
+   ]
+  },
+  {
+   "id": "m17",
+   "order": 24,
+   "title": "17 - DevOps Career Hub (Bonus Lectures)",
+   "type": "module",
+   "phase": 5,
+   "itemIds": [
+    "m17-00",
+    "m17-01",
+    "m17-02",
+    "m17-03",
+    "m17-04",
+    "m17-05",
+    "m17-06",
+    "m17-07",
+    "m17-08",
+    "m17-09",
+    "m17-10"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "m0-00",
+   "sectionId": "m0",
+   "order": 0,
+   "title": "0 - Tell us about you :)",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m0-01",
+   "sectionId": "m0",
+   "order": 1,
+   "title": "1 - Bootcamp Overview",
+   "lengthSec": 433,
+   "kind": "video"
+  },
+  {
+   "id": "m0-02",
+   "sectionId": "m0",
+   "order": 2,
+   "title": "2 - Recommended Learning Schedule",
+   "lengthSec": null,
+   "kind": "schedule"
+  },
+  {
+   "id": "m0-03",
+   "sectionId": "m0",
+   "order": 3,
+   "title": "3 - How to Prepare for Digital Badge Certificate [IMPORTANT]",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m0-04",
+   "sectionId": "m0",
+   "order": 4,
+   "title": "4 - How to Work Through the Bootcamp [IMPORTANT]",
+   "lengthSec": 573,
+   "kind": "video"
+  },
+  {
+   "id": "m0-05",
+   "sectionId": "m0",
+   "order": 5,
+   "title": "5 - Activate Mentoring Emails (Your Personal Guidance by Nana)",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m0-06",
+   "sectionId": "m0",
+   "order": 6,
+   "title": "6 - Administrative Questions",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "p1-enter-00",
+   "sectionId": "p1-enter",
+   "order": 0,
+   "title": "Grab your Weekly Learning Schedule | For Level 1",
+   "lengthSec": 148,
+   "kind": "schedule"
+  },
+  {
+   "id": "m1-00",
+   "sectionId": "m1",
+   "order": 0,
+   "title": "0 - Module Handout",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m1-01",
+   "sectionId": "m1",
+   "order": 1,
+   "title": "1 - Introduction to DevOps",
+   "lengthSec": 1324,
+   "kind": "video"
+  },
+  {
+   "id": "m2-00",
+   "sectionId": "m2",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 280,
+   "kind": "video"
+  },
+  {
+   "id": "m2-01",
+   "sectionId": "m2",
+   "order": 1,
+   "title": "0 - Module Resources (Handout & Checklist & Git Repository)",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m2-02",
+   "sectionId": "m2",
+   "order": 2,
+   "title": "1 - Introduction to Operating Systems",
+   "lengthSec": 1413,
+   "kind": "video"
+  },
+  {
+   "id": "m2-03",
+   "sectionId": "m2",
+   "order": 3,
+   "title": "2 - Introduction to Virtualization & Virtual Machines",
+   "lengthSec": 865,
+   "kind": "video"
+  },
+  {
+   "id": "m2-04",
+   "sectionId": "m2",
+   "order": 4,
+   "title": "3 - Setup a Linux Virtual Machine",
+   "lengthSec": 1672,
+   "kind": "video"
+  },
+  {
+   "id": "m2-05",
+   "sectionId": "m2",
+   "order": 5,
+   "title": "4 - Linux File System",
+   "lengthSec": 1577,
+   "kind": "video"
+  },
+  {
+   "id": "m2-06",
+   "sectionId": "m2",
+   "order": 6,
+   "title": "5 - Introduction to Command Line Interface (CLI - Part 1)",
+   "lengthSec": 290,
+   "kind": "video"
+  },
+  {
+   "id": "m2-07",
+   "sectionId": "m2",
+   "order": 7,
+   "title": "6 - Basic Linux Commands (CLI - Part 2)",
+   "lengthSec": 1989,
+   "kind": "video"
+  },
+  {
+   "id": "m2-08",
+   "sectionId": "m2",
+   "order": 8,
+   "title": "7 - Package Manager - Installing Software on Linux",
+   "lengthSec": 1812,
+   "kind": "video"
+  },
+  {
+   "id": "m2-09",
+   "sectionId": "m2",
+   "order": 9,
+   "title": "8 - Working with Vim Editor",
+   "lengthSec": 1013,
+   "kind": "video"
+  },
+  {
+   "id": "m2-10",
+   "sectionId": "m2",
+   "order": 10,
+   "title": "9 - Linux Accounts & Groups (Users & Permissions Part 1)",
+   "lengthSec": 1517,
+   "kind": "video"
+  },
+  {
+   "id": "m2-11",
+   "sectionId": "m2",
+   "order": 11,
+   "title": "10 - File Ownership & Permissions (Users & Permissions - Part 2)",
+   "lengthSec": 1311,
+   "kind": "video"
+  },
+  {
+   "id": "m2-12",
+   "sectionId": "m2",
+   "order": 12,
+   "title": "11 - Basic Linux Commands - Pipes & Redirects (CLI - Part 3)",
+   "lengthSec": 1319,
+   "kind": "video"
+  },
+  {
+   "id": "m2-13",
+   "sectionId": "m2",
+   "order": 13,
+   "title": "12 - Introduction to Shell Scripting Part 1",
+   "lengthSec": 767,
+   "kind": "video"
+  },
+  {
+   "id": "m2-14",
+   "sectionId": "m2",
+   "order": 14,
+   "title": "13 - Shell Scripting Part 2 - Concepts & Syntax",
+   "lengthSec": 2723,
+   "kind": "video"
+  },
+  {
+   "id": "m2-15",
+   "sectionId": "m2",
+   "order": 15,
+   "title": "14 - Shell Scripting Part 3 - Concepts & Syntax",
+   "lengthSec": 1200,
+   "kind": "video"
+  },
+  {
+   "id": "m2-16",
+   "sectionId": "m2",
+   "order": 16,
+   "title": "15 - Environment Variables",
+   "lengthSec": 1619,
+   "kind": "video"
+  },
+  {
+   "id": "m2-17",
+   "sectionId": "m2",
+   "order": 17,
+   "title": "16 - Networking",
+   "lengthSec": 1686,
+   "kind": "video"
+  },
+  {
+   "id": "m2-18",
+   "sectionId": "m2",
+   "order": 18,
+   "title": "17 - SSH",
+   "lengthSec": 1442,
+   "kind": "video"
+  },
+  {
+   "id": "m3-00",
+   "sectionId": "m3",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 90,
+   "kind": "video"
+  },
+  {
+   "id": "m3-01",
+   "sectionId": "m3",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m3-02",
+   "sectionId": "m3",
+   "order": 2,
+   "title": "1 - Introduction to Version Control and Git",
+   "lengthSec": 304,
+   "kind": "video"
+  },
+  {
+   "id": "m3-03",
+   "sectionId": "m3",
+   "order": 3,
+   "title": "2 - Basic Concepts of Git",
+   "lengthSec": 129,
+   "kind": "video"
+  },
+  {
+   "id": "m3-04",
+   "sectionId": "m3",
+   "order": 4,
+   "title": "3 - Setup Git Repository Remote and Local",
+   "lengthSec": 653,
+   "kind": "video"
+  },
+  {
+   "id": "m3-05",
+   "sectionId": "m3",
+   "order": 5,
+   "title": "4 - Working with Git",
+   "lengthSec": 418,
+   "kind": "video"
+  },
+  {
+   "id": "m3-06",
+   "sectionId": "m3",
+   "order": 6,
+   "title": "5 - Initialize a Git project locally",
+   "lengthSec": 411,
+   "kind": "project"
+  },
+  {
+   "id": "m3-07",
+   "sectionId": "m3",
+   "order": 7,
+   "title": "6 - Concept of Branches",
+   "lengthSec": 881,
+   "kind": "video"
+  },
+  {
+   "id": "m3-08",
+   "sectionId": "m3",
+   "order": 8,
+   "title": "7 - Merge Requests",
+   "lengthSec": 370,
+   "kind": "video"
+  },
+  {
+   "id": "m3-09",
+   "sectionId": "m3",
+   "order": 9,
+   "title": "8 - Deleting Branches",
+   "lengthSec": 236,
+   "kind": "video"
+  },
+  {
+   "id": "m3-10",
+   "sectionId": "m3",
+   "order": 10,
+   "title": "9 - Rebase",
+   "lengthSec": 319,
+   "kind": "video"
+  },
+  {
+   "id": "m3-11",
+   "sectionId": "m3",
+   "order": 11,
+   "title": "10 - Resolving Merge Conflicts",
+   "lengthSec": 313,
+   "kind": "video"
+  },
+  {
+   "id": "m3-12",
+   "sectionId": "m3",
+   "order": 12,
+   "title": "11 - Gitignore",
+   "lengthSec": 412,
+   "kind": "video"
+  },
+  {
+   "id": "m3-13",
+   "sectionId": "m3",
+   "order": 13,
+   "title": "12 - Git stash",
+   "lengthSec": 205,
+   "kind": "video"
+  },
+  {
+   "id": "m3-14",
+   "sectionId": "m3",
+   "order": 14,
+   "title": "13 - Going back in history",
+   "lengthSec": 233,
+   "kind": "video"
+  },
+  {
+   "id": "m3-15",
+   "sectionId": "m3",
+   "order": 15,
+   "title": "14 - Undoing commits",
+   "lengthSec": 747,
+   "kind": "video"
+  },
+  {
+   "id": "m3-16",
+   "sectionId": "m3",
+   "order": 16,
+   "title": "15 - Merging branches",
+   "lengthSec": 229,
+   "kind": "video"
+  },
+  {
+   "id": "m3-17",
+   "sectionId": "m3",
+   "order": 17,
+   "title": "16 - Git for Devops",
+   "lengthSec": 308,
+   "kind": "video"
+  },
+  {
+   "id": "mdb-00",
+   "sectionId": "mdb",
+   "order": 0,
+   "title": "0 - Module Handout",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "mdb-01",
+   "sectionId": "mdb",
+   "order": 1,
+   "title": "1 - Databases in development process",
+   "lengthSec": 776,
+   "kind": "video"
+  },
+  {
+   "id": "mdb-02",
+   "sectionId": "mdb",
+   "order": 2,
+   "title": "2 - Database Types",
+   "lengthSec": 990,
+   "kind": "video"
+  },
+  {
+   "id": "m4-00",
+   "sectionId": "m4",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 70,
+   "kind": "video"
+  },
+  {
+   "id": "m4-01",
+   "sectionId": "m4",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m4-02",
+   "sectionId": "m4",
+   "order": 2,
+   "title": "1 - Introduction to Build Tools",
+   "lengthSec": 229,
+   "kind": "video"
+  },
+  {
+   "id": "m4-03",
+   "sectionId": "m4",
+   "order": 3,
+   "title": "2 - Install Build Tools",
+   "lengthSec": 91,
+   "kind": "video"
+  },
+  {
+   "id": "m4-04",
+   "sectionId": "m4",
+   "order": 4,
+   "title": "3 - Installation Help for Windows User - Part 1",
+   "lengthSec": 1407,
+   "kind": "video"
+  },
+  {
+   "id": "m4-05",
+   "sectionId": "m4",
+   "order": 5,
+   "title": "4 - Installation Help for Windows User - Part 2",
+   "lengthSec": 1071,
+   "kind": "video"
+  },
+  {
+   "id": "m4-06",
+   "sectionId": "m4",
+   "order": 6,
+   "title": "5 - Installation Help for macOS-Unix User",
+   "lengthSec": 1442,
+   "kind": "video"
+  },
+  {
+   "id": "m4-07",
+   "sectionId": "m4",
+   "order": 7,
+   "title": "6 - Build an Artifact",
+   "lengthSec": 154,
+   "kind": "video"
+  },
+  {
+   "id": "m4-08",
+   "sectionId": "m4",
+   "order": 8,
+   "title": "7 - Build Tools for Development",
+   "lengthSec": 240,
+   "kind": "video"
+  },
+  {
+   "id": "m4-09",
+   "sectionId": "m4",
+   "order": 9,
+   "title": "8 - Run the Application",
+   "lengthSec": 64,
+   "kind": "video"
+  },
+  {
+   "id": "m4-10",
+   "sectionId": "m4",
+   "order": 10,
+   "title": "9 - Build JS Applications",
+   "lengthSec": 857,
+   "kind": "video"
+  },
+  {
+   "id": "m4-11",
+   "sectionId": "m4",
+   "order": 11,
+   "title": "10 - Common Concepts and Differences of Build Tools",
+   "lengthSec": 120,
+   "kind": "video"
+  },
+  {
+   "id": "m4-12",
+   "sectionId": "m4",
+   "order": 12,
+   "title": "11 - Publish an Artifact",
+   "lengthSec": 83,
+   "kind": "video"
+  },
+  {
+   "id": "m4-13",
+   "sectionId": "m4",
+   "order": 13,
+   "title": "12 - Build Tools & Docker",
+   "lengthSec": 362,
+   "kind": "video"
+  },
+  {
+   "id": "m4-14",
+   "sectionId": "m4",
+   "order": 14,
+   "title": "13 - Build Tools for DevOps",
+   "lengthSec": 207,
+   "kind": "video"
+  },
+  {
+   "id": "p2-enter-00",
+   "sectionId": "p2-enter",
+   "order": 0,
+   "title": "Grab your Weekly Learning Schedule | For Level 2",
+   "lengthSec": 92,
+   "kind": "schedule"
+  },
+  {
+   "id": "p2-enter-01",
+   "sectionId": "p2-enter",
+   "order": 1,
+   "title": "Share your feedback so far",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m5-00",
+   "sectionId": "m5",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 38,
+   "kind": "video"
+  },
+  {
+   "id": "m5-01",
+   "sectionId": "m5",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m5-02",
+   "sectionId": "m5",
+   "order": 2,
+   "title": "1 - Intro to Cloud & IaaS",
+   "lengthSec": 246,
+   "kind": "video"
+  },
+  {
+   "id": "m5-03",
+   "sectionId": "m5",
+   "order": 3,
+   "title": "2 - Setup Server on DigitalOcean",
+   "lengthSec": 681,
+   "kind": "video"
+  },
+  {
+   "id": "m5-04",
+   "sectionId": "m5",
+   "order": 4,
+   "title": "3 - Deploy and run application artifact on Droplet",
+   "lengthSec": 369,
+   "kind": "video"
+  },
+  {
+   "id": "m5-05",
+   "sectionId": "m5",
+   "order": 5,
+   "title": "4 - Create and configure a Linux user on a cloud server",
+   "lengthSec": 441,
+   "kind": "video"
+  },
+  {
+   "id": "m6-00",
+   "sectionId": "m6",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 72,
+   "kind": "video"
+  },
+  {
+   "id": "m6-01",
+   "sectionId": "m6",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m6-02",
+   "sectionId": "m6",
+   "order": 2,
+   "title": "1 - Intro to Artifact Repository Manager",
+   "lengthSec": 814,
+   "kind": "video"
+  },
+  {
+   "id": "m6-03",
+   "sectionId": "m6",
+   "order": 3,
+   "title": "2 - Install and Run Nexus on a cloud server",
+   "lengthSec": 721,
+   "kind": "video"
+  },
+  {
+   "id": "m6-04",
+   "sectionId": "m6",
+   "order": 4,
+   "title": "3 - Introduction to Nexus",
+   "lengthSec": 226,
+   "kind": "video"
+  },
+  {
+   "id": "m6-05",
+   "sectionId": "m6",
+   "order": 5,
+   "title": "4 - Repository Types",
+   "lengthSec": 759,
+   "kind": "video"
+  },
+  {
+   "id": "m6-06",
+   "sectionId": "m6",
+   "order": 6,
+   "title": "5 - Publish Artifact to Repository",
+   "lengthSec": 1360,
+   "kind": "video"
+  },
+  {
+   "id": "m6-07",
+   "sectionId": "m6",
+   "order": 7,
+   "title": "6 - Nexus REST API",
+   "lengthSec": 550,
+   "kind": "video"
+  },
+  {
+   "id": "m6-08",
+   "sectionId": "m6",
+   "order": 8,
+   "title": "7 - Blob Store",
+   "lengthSec": 665,
+   "kind": "video"
+  },
+  {
+   "id": "m6-09",
+   "sectionId": "m6",
+   "order": 9,
+   "title": "8 - Component vs Asset",
+   "lengthSec": 221,
+   "kind": "video"
+  },
+  {
+   "id": "m6-10",
+   "sectionId": "m6",
+   "order": 10,
+   "title": "9 - Cleanup Policies and Scheduled Tasks",
+   "lengthSec": 619,
+   "kind": "schedule"
+  },
+  {
+   "id": "m7-00",
+   "sectionId": "m7",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 141,
+   "kind": "video"
+  },
+  {
+   "id": "m7-01",
+   "sectionId": "m7",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m7-02",
+   "sectionId": "m7",
+   "order": 2,
+   "title": "1 - What is a Container",
+   "lengthSec": 551,
+   "kind": "video"
+  },
+  {
+   "id": "m7-03",
+   "sectionId": "m7",
+   "order": 3,
+   "title": "2 - Container vs Image",
+   "lengthSec": 616,
+   "kind": "video"
+  },
+  {
+   "id": "m7-04",
+   "sectionId": "m7",
+   "order": 4,
+   "title": "3 - Docker vs. Virtual Machine",
+   "lengthSec": 302,
+   "kind": "video"
+  },
+  {
+   "id": "m7-05",
+   "sectionId": "m7",
+   "order": 5,
+   "title": "4 - Docker Architecture and components",
+   "lengthSec": 143,
+   "kind": "video"
+  },
+  {
+   "id": "m7-06",
+   "sectionId": "m7",
+   "order": 6,
+   "title": "5 - Main Docker Commands",
+   "lengthSec": 848,
+   "kind": "video"
+  },
+  {
+   "id": "m7-07",
+   "sectionId": "m7",
+   "order": 7,
+   "title": "6 - Debug Commands",
+   "lengthSec": 514,
+   "kind": "video"
+  },
+  {
+   "id": "m7-08",
+   "sectionId": "m7",
+   "order": 8,
+   "title": "7 - Docker Demo - Project Overview",
+   "lengthSec": 199,
+   "kind": "project"
+  },
+  {
+   "id": "m7-09",
+   "sectionId": "m7",
+   "order": 9,
+   "title": "8 - Developing with Docker",
+   "lengthSec": 1189,
+   "kind": "video"
+  },
+  {
+   "id": "m7-10",
+   "sectionId": "m7",
+   "order": 10,
+   "title": "9 - Docker Compose - Run multiple Docker containers",
+   "lengthSec": 743,
+   "kind": "video"
+  },
+  {
+   "id": "m7-11",
+   "sectionId": "m7",
+   "order": 11,
+   "title": "10 - Dockerfile - Build your own Docker Image",
+   "lengthSec": 1535,
+   "kind": "video"
+  },
+  {
+   "id": "m7-12",
+   "sectionId": "m7",
+   "order": 12,
+   "title": "11 - Private Docker Repository",
+   "lengthSec": 1261,
+   "kind": "video"
+  },
+  {
+   "id": "m7-13",
+   "sectionId": "m7",
+   "order": 13,
+   "title": "12 - Deploy docker application on a server",
+   "lengthSec": 527,
+   "kind": "video"
+  },
+  {
+   "id": "m7-14",
+   "sectionId": "m7",
+   "order": 14,
+   "title": "13 - Docker Volumes - Persisting Data",
+   "lengthSec": 332,
+   "kind": "video"
+  },
+  {
+   "id": "m7-15",
+   "sectionId": "m7",
+   "order": 15,
+   "title": "14 - Docker Volumes Demo",
+   "lengthSec": 732,
+   "kind": "demo"
+  },
+  {
+   "id": "m7-16",
+   "sectionId": "m7",
+   "order": 16,
+   "title": "15 - Deploy Nexus as Docker Container",
+   "lengthSec": 693,
+   "kind": "video"
+  },
+  {
+   "id": "m7-17",
+   "sectionId": "m7",
+   "order": 17,
+   "title": "16 - Docker Best Practices",
+   "lengthSec": 990,
+   "kind": "video"
+  },
+  {
+   "id": "p3-enter-00",
+   "sectionId": "p3-enter",
+   "order": 0,
+   "title": "Grab your Weekly Learning Schedule | For Level 3",
+   "lengthSec": 245,
+   "kind": "schedule"
+  },
+  {
+   "id": "p3-enter-01",
+   "sectionId": "p3-enter",
+   "order": 1,
+   "title": "Share your feedback so far",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m8-00",
+   "sectionId": "m8",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 145,
+   "kind": "video"
+  },
+  {
+   "id": "m8-01",
+   "sectionId": "m8",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m8-02",
+   "sectionId": "m8",
+   "order": 2,
+   "title": "1 - Intro to Build Automation",
+   "lengthSec": 522,
+   "kind": "video"
+  },
+  {
+   "id": "m8-03",
+   "sectionId": "m8",
+   "order": 3,
+   "title": "2 - Install Jenkins",
+   "lengthSec": 747,
+   "kind": "video"
+  },
+  {
+   "id": "m8-04",
+   "sectionId": "m8",
+   "order": 4,
+   "title": "3 - Introduction to Jenkins UI",
+   "lengthSec": 142,
+   "kind": "video"
+  },
+  {
+   "id": "m8-05",
+   "sectionId": "m8",
+   "order": 5,
+   "title": "4 - Install Build Tools in Jenkins",
+   "lengthSec": 592,
+   "kind": "video"
+  },
+  {
+   "id": "m8-06",
+   "sectionId": "m8",
+   "order": 6,
+   "title": "5 - Jenkins Basics Demo - Freestyle Job",
+   "lengthSec": 1334,
+   "kind": "demo"
+  },
+  {
+   "id": "m8-07",
+   "sectionId": "m8",
+   "order": 7,
+   "title": "6 - Docker in Jenkins",
+   "lengthSec": 1763,
+   "kind": "video"
+  },
+  {
+   "id": "m8-08",
+   "sectionId": "m8",
+   "order": 8,
+   "title": "7 - Freestyle to Pipeline Job",
+   "lengthSec": 378,
+   "kind": "video"
+  },
+  {
+   "id": "m8-09",
+   "sectionId": "m8",
+   "order": 9,
+   "title": "8 - Intro to Pipeline Job",
+   "lengthSec": 1010,
+   "kind": "video"
+  },
+  {
+   "id": "m8-10",
+   "sectionId": "m8",
+   "order": 10,
+   "title": "9 - Jenkinsfile Syntax",
+   "lengthSec": 2046,
+   "kind": "video"
+  },
+  {
+   "id": "m8-11",
+   "sectionId": "m8",
+   "order": 11,
+   "title": "10 - Create complete Pipeline",
+   "lengthSec": 659,
+   "kind": "video"
+  },
+  {
+   "id": "m8-12",
+   "sectionId": "m8",
+   "order": 12,
+   "title": "11 - Intro to Multibranch Pipeline",
+   "lengthSec": 829,
+   "kind": "video"
+  },
+  {
+   "id": "m8-13",
+   "sectionId": "m8",
+   "order": 13,
+   "title": "12 - Jenkins Jobs Overview",
+   "lengthSec": 195,
+   "kind": "video"
+  },
+  {
+   "id": "m8-14",
+   "sectionId": "m8",
+   "order": 14,
+   "title": "13 - Credentials in Jenkins",
+   "lengthSec": 395,
+   "kind": "admin"
+  },
+  {
+   "id": "m8-15",
+   "sectionId": "m8",
+   "order": 15,
+   "title": "14 - Jenkins Shared Library",
+   "lengthSec": 2589,
+   "kind": "video"
+  },
+  {
+   "id": "m8-16",
+   "sectionId": "m8",
+   "order": 16,
+   "title": "15 - Webhooks - Trigger Pipeline Jobs automatically",
+   "lengthSec": 1435,
+   "kind": "video"
+  },
+  {
+   "id": "m8-17",
+   "sectionId": "m8",
+   "order": 17,
+   "title": "16 - Dynamically Increment Application version in Jenkins Pipeline - Part 1",
+   "lengthSec": 2519,
+   "kind": "video"
+  },
+  {
+   "id": "m8-18",
+   "sectionId": "m8",
+   "order": 18,
+   "title": "17 - Dynamically Increment Application version in Jenkins Pipeline - Part 2",
+   "lengthSec": 1461,
+   "kind": "video"
+  },
+  {
+   "id": "m9-00",
+   "sectionId": "m9",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 123,
+   "kind": "video"
+  },
+  {
+   "id": "m9-01",
+   "sectionId": "m9",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m9-02",
+   "sectionId": "m9",
+   "order": 2,
+   "title": "1 - Introduction to AWS",
+   "lengthSec": 354,
+   "kind": "video"
+  },
+  {
+   "id": "m9-03",
+   "sectionId": "m9",
+   "order": 3,
+   "title": "2 - Create an AWS account",
+   "lengthSec": 169,
+   "kind": "video"
+  },
+  {
+   "id": "m9-04",
+   "sectionId": "m9",
+   "order": 4,
+   "title": "3 - IAM - Manage Users, Roles and Permissions",
+   "lengthSec": 1072,
+   "kind": "video"
+  },
+  {
+   "id": "m9-05",
+   "sectionId": "m9",
+   "order": 5,
+   "title": "4 - Regions & Availability Zones",
+   "lengthSec": 276,
+   "kind": "video"
+  },
+  {
+   "id": "m9-06",
+   "sectionId": "m9",
+   "order": 6,
+   "title": "5 - VPC - Manage Private Network on AWS",
+   "lengthSec": 763,
+   "kind": "video"
+  },
+  {
+   "id": "m9-07",
+   "sectionId": "m9",
+   "order": 7,
+   "title": "6 - CIDR Blocks explained",
+   "lengthSec": 388,
+   "kind": "video"
+  },
+  {
+   "id": "m9-08",
+   "sectionId": "m9",
+   "order": 8,
+   "title": "7 - Introduction to EC2 Virtual Cloud Server",
+   "lengthSec": 2155,
+   "kind": "video"
+  },
+  {
+   "id": "m9-09",
+   "sectionId": "m9",
+   "order": 9,
+   "title": "8 - Deploy to EC2 server from Jenkins Pipeline - CI/CD Part 1",
+   "lengthSec": 1546,
+   "kind": "video"
+  },
+  {
+   "id": "m9-10",
+   "sectionId": "m9",
+   "order": 10,
+   "title": "9 - Deploy to EC2 server from Jenkins Pipeline - CI/CD Part 2",
+   "lengthSec": 1657,
+   "kind": "video"
+  },
+  {
+   "id": "m9-11",
+   "sectionId": "m9",
+   "order": 11,
+   "title": "10 - Deploy to EC2 server from Jenkins Pipeline - CI/CD Part 3",
+   "lengthSec": 497,
+   "kind": "video"
+  },
+  {
+   "id": "m9-12",
+   "sectionId": "m9",
+   "order": 12,
+   "title": "11 - ECR - Elastic Container Registry",
+   "lengthSec": 710,
+   "kind": "video"
+  },
+  {
+   "id": "m9-13",
+   "sectionId": "m9",
+   "order": 13,
+   "title": "12 - Introduction to AWS CLI - Part 1",
+   "lengthSec": 1866,
+   "kind": "video"
+  },
+  {
+   "id": "m9-14",
+   "sectionId": "m9",
+   "order": 14,
+   "title": "13 - Introduction to AWS CLI - Part 2",
+   "lengthSec": 1778,
+   "kind": "video"
+  },
+  {
+   "id": "m9-15",
+   "sectionId": "m9",
+   "order": 15,
+   "title": "14 - AWS & Terraform Preview",
+   "lengthSec": 167,
+   "kind": "video"
+  },
+  {
+   "id": "m9-16",
+   "sectionId": "m9",
+   "order": 16,
+   "title": "15 - Container Services on AWS Preview",
+   "lengthSec": 84,
+   "kind": "video"
+  },
+  {
+   "id": "m10-00",
+   "sectionId": "m10",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 307,
+   "kind": "video"
+  },
+  {
+   "id": "m10-01",
+   "sectionId": "m10",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m10-02",
+   "sectionId": "m10",
+   "order": 2,
+   "title": "1 - Intro to Kubernetes",
+   "lengthSec": 172,
+   "kind": "video"
+  },
+  {
+   "id": "m10-03",
+   "sectionId": "m10",
+   "order": 3,
+   "title": "2 - Main Kubernetes Components",
+   "lengthSec": 1156,
+   "kind": "video"
+  },
+  {
+   "id": "m10-04",
+   "sectionId": "m10",
+   "order": 4,
+   "title": "3 - Kubernetes Architecture",
+   "lengthSec": 770,
+   "kind": "video"
+  },
+  {
+   "id": "m10-05",
+   "sectionId": "m10",
+   "order": 5,
+   "title": "4 - Minikube and kubectl - Local Kubernetes Cluster",
+   "lengthSec": 490,
+   "kind": "video"
+  },
+  {
+   "id": "m10-06",
+   "sectionId": "m10",
+   "order": 6,
+   "title": "5 - Main kubectl commands",
+   "lengthSec": 976,
+   "kind": "video"
+  },
+  {
+   "id": "m10-07",
+   "sectionId": "m10",
+   "order": 7,
+   "title": "6 - YAML Configuration File",
+   "lengthSec": 840,
+   "kind": "video"
+  },
+  {
+   "id": "m10-08",
+   "sectionId": "m10",
+   "order": 8,
+   "title": "7 - Complete Demo Project - Deploying Application in Kubernetes Cluster",
+   "lengthSec": 1843,
+   "kind": "project"
+  },
+  {
+   "id": "m10-09",
+   "sectionId": "m10",
+   "order": 9,
+   "title": "8 - Namespaces - Organizing Components",
+   "lengthSec": 939,
+   "kind": "video"
+  },
+  {
+   "id": "m10-10",
+   "sectionId": "m10",
+   "order": 10,
+   "title": "9 - Services - Connecting to Applications inside cluster",
+   "lengthSec": 1394,
+   "kind": "video"
+  },
+  {
+   "id": "m10-11",
+   "sectionId": "m10",
+   "order": 11,
+   "title": "10 - Ingress - Connecting to Applications outside cluster",
+   "lengthSec": 1402,
+   "kind": "video"
+  },
+  {
+   "id": "m10-12",
+   "sectionId": "m10",
+   "order": 12,
+   "title": "11 - Gateway API",
+   "lengthSec": 601,
+   "kind": "video"
+  },
+  {
+   "id": "m10-13",
+   "sectionId": "m10",
+   "order": 13,
+   "title": "12 - Volumes - Persisting Application Data",
+   "lengthSec": 1221,
+   "kind": "video"
+  },
+  {
+   "id": "m10-14",
+   "sectionId": "m10",
+   "order": 14,
+   "title": "13 - ConfigMap & Secret Volume Types",
+   "lengthSec": 941,
+   "kind": "video"
+  },
+  {
+   "id": "m10-15",
+   "sectionId": "m10",
+   "order": 15,
+   "title": "14 - StatefulSet - Deploying Stateful Applications",
+   "lengthSec": 906,
+   "kind": "video"
+  },
+  {
+   "id": "m10-16",
+   "sectionId": "m10",
+   "order": 16,
+   "title": "15 - Managed Kubernetes Services Explained",
+   "lengthSec": 878,
+   "kind": "video"
+  },
+  {
+   "id": "m10-17",
+   "sectionId": "m10",
+   "order": 17,
+   "title": "16 - Helm - Package Manager for Kubernetes",
+   "lengthSec": 749,
+   "kind": "video"
+  },
+  {
+   "id": "m10-18",
+   "sectionId": "m10",
+   "order": 18,
+   "title": "17 - Helm Demo - Managed K8s cluster",
+   "lengthSec": 1804,
+   "kind": "demo"
+  },
+  {
+   "id": "m10-19",
+   "sectionId": "m10",
+   "order": 19,
+   "title": "18 - Deploying Images in Kubernetes from private Docker repository",
+   "lengthSec": 1252,
+   "kind": "video"
+  },
+  {
+   "id": "m10-20",
+   "sectionId": "m10",
+   "order": 20,
+   "title": "19 - Kubernetes Operators for Managing Complex Applications",
+   "lengthSec": 578,
+   "kind": "video"
+  },
+  {
+   "id": "m10-21",
+   "sectionId": "m10",
+   "order": 21,
+   "title": "20 - Secure your cluster - Authorization with RBAC",
+   "lengthSec": 945,
+   "kind": "video"
+  },
+  {
+   "id": "m10-22",
+   "sectionId": "m10",
+   "order": 22,
+   "title": "21 - Microservices in Kubernetes",
+   "lengthSec": 424,
+   "kind": "video"
+  },
+  {
+   "id": "m10-23",
+   "sectionId": "m10",
+   "order": 23,
+   "title": "22 - Demo project: Deploy Microservices Application",
+   "lengthSec": 2054,
+   "kind": "project"
+  },
+  {
+   "id": "m10-24",
+   "sectionId": "m10",
+   "order": 24,
+   "title": "23 - Production & Security Best Practices",
+   "lengthSec": 1769,
+   "kind": "video"
+  },
+  {
+   "id": "m10-25",
+   "sectionId": "m10",
+   "order": 25,
+   "title": "24 - Demo project: Create Helm Chart for Microservices",
+   "lengthSec": 2582,
+   "kind": "project"
+  },
+  {
+   "id": "m10-26",
+   "sectionId": "m10",
+   "order": 26,
+   "title": "25 - Demo project: Deploy Microservices with Helmfile",
+   "lengthSec": 937,
+   "kind": "project"
+  },
+  {
+   "id": "m11-00",
+   "sectionId": "m11",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 124,
+   "kind": "video"
+  },
+  {
+   "id": "m11-01",
+   "sectionId": "m11",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m11-02",
+   "sectionId": "m11",
+   "order": 2,
+   "title": "1 - Container Services on AWS",
+   "lengthSec": 1711,
+   "kind": "video"
+  },
+  {
+   "id": "m11-03",
+   "sectionId": "m11",
+   "order": 3,
+   "title": "2 - Create EKS cluster with AWS Management Console",
+   "lengthSec": 3542,
+   "kind": "video"
+  },
+  {
+   "id": "m11-04",
+   "sectionId": "m11",
+   "order": 4,
+   "title": "3 - Configure Autoscaling in EKS cluster",
+   "lengthSec": 2494,
+   "kind": "video"
+  },
+  {
+   "id": "m11-05",
+   "sectionId": "m11",
+   "order": 5,
+   "title": "4 - Create Fargate Profile for EKS Cluster",
+   "lengthSec": 1550,
+   "kind": "video"
+  },
+  {
+   "id": "m11-06",
+   "sectionId": "m11",
+   "order": 6,
+   "title": "5 - Create EKS cluster with eksctl command line tool",
+   "lengthSec": 977,
+   "kind": "video"
+  },
+  {
+   "id": "m11-07",
+   "sectionId": "m11",
+   "order": 7,
+   "title": "6 - Deploy to EKS Cluster from Jenkins Pipeline",
+   "lengthSec": 1582,
+   "kind": "video"
+  },
+  {
+   "id": "m11-08",
+   "sectionId": "m11",
+   "order": 8,
+   "title": "7 - BONUS: Deploy to LKE Cluster from Jenkins Pipeline",
+   "lengthSec": 841,
+   "kind": "video"
+  },
+  {
+   "id": "m11-09",
+   "sectionId": "m11",
+   "order": 9,
+   "title": "8 - Jenkins Credentials Note on Best Practices",
+   "lengthSec": 157,
+   "kind": "admin"
+  },
+  {
+   "id": "m11-10",
+   "sectionId": "m11",
+   "order": 10,
+   "title": "9 - Complete CI/CD Pipeline with EKS and DockerHub",
+   "lengthSec": 1320,
+   "kind": "video"
+  },
+  {
+   "id": "m11-11",
+   "sectionId": "m11",
+   "order": 11,
+   "title": "10 - Complete CI/CD Pipeline with EKS and ECR",
+   "lengthSec": 1102,
+   "kind": "video"
+  },
+  {
+   "id": "p4-enter-00",
+   "sectionId": "p4-enter",
+   "order": 0,
+   "title": "Grab your Weekly Learning Schedule | For Level 4",
+   "lengthSec": 197,
+   "kind": "schedule"
+  },
+  {
+   "id": "p4-enter-01",
+   "sectionId": "p4-enter",
+   "order": 1,
+   "title": "Share your feedback so far",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m12-00",
+   "sectionId": "m12",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 210,
+   "kind": "video"
+  },
+  {
+   "id": "m12-01",
+   "sectionId": "m12",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m12-02",
+   "sectionId": "m12",
+   "order": 2,
+   "title": "1 - Introduction to Terraform",
+   "lengthSec": 1099,
+   "kind": "video"
+  },
+  {
+   "id": "m12-03",
+   "sectionId": "m12",
+   "order": 3,
+   "title": "2 - Install Terraform & Setup Terraform Project",
+   "lengthSec": 207,
+   "kind": "project"
+  },
+  {
+   "id": "m12-04",
+   "sectionId": "m12",
+   "order": 4,
+   "title": "3 - Providers in Terraform",
+   "lengthSec": 1274,
+   "kind": "video"
+  },
+  {
+   "id": "m12-05",
+   "sectionId": "m12",
+   "order": 5,
+   "title": "4 - Resources & Data Sources",
+   "lengthSec": 1380,
+   "kind": "video"
+  },
+  {
+   "id": "m12-06",
+   "sectionId": "m12",
+   "order": 6,
+   "title": "5 - Change & Destroy Terraform Resources",
+   "lengthSec": 581,
+   "kind": "video"
+  },
+  {
+   "id": "m12-07",
+   "sectionId": "m12",
+   "order": 7,
+   "title": "6 - Terraform commands",
+   "lengthSec": 242,
+   "kind": "video"
+  },
+  {
+   "id": "m12-08",
+   "sectionId": "m12",
+   "order": 8,
+   "title": "7 - Terraform State",
+   "lengthSec": 500,
+   "kind": "video"
+  },
+  {
+   "id": "m12-09",
+   "sectionId": "m12",
+   "order": 9,
+   "title": "8 - Output Values",
+   "lengthSec": 299,
+   "kind": "video"
+  },
+  {
+   "id": "m12-10",
+   "sectionId": "m12",
+   "order": 10,
+   "title": "9 - Variables in Terraform",
+   "lengthSec": 1316,
+   "kind": "video"
+  },
+  {
+   "id": "m12-11",
+   "sectionId": "m12",
+   "order": 11,
+   "title": "10 - Environment Variables in Terraform",
+   "lengthSec": 565,
+   "kind": "video"
+  },
+  {
+   "id": "m12-12",
+   "sectionId": "m12",
+   "order": 12,
+   "title": "11 - Create Git Repository for local Terraform Project",
+   "lengthSec": 380,
+   "kind": "project"
+  },
+  {
+   "id": "m12-13",
+   "sectionId": "m12",
+   "order": 13,
+   "title": "12 - Automate Provisioning EC2 with Terraform - Part 1",
+   "lengthSec": 2992,
+   "kind": "video"
+  },
+  {
+   "id": "m12-14",
+   "sectionId": "m12",
+   "order": 14,
+   "title": "13 - Automate Provisioning EC2 with Terraform - Part 2",
+   "lengthSec": 2435,
+   "kind": "video"
+  },
+  {
+   "id": "m12-15",
+   "sectionId": "m12",
+   "order": 15,
+   "title": "14 - Automate Provisioning EC2 with Terraform - Part 3",
+   "lengthSec": 1063,
+   "kind": "video"
+  },
+  {
+   "id": "m12-16",
+   "sectionId": "m12",
+   "order": 16,
+   "title": "15 - Provisioners in Terraform",
+   "lengthSec": 1327,
+   "kind": "video"
+  },
+  {
+   "id": "m12-17",
+   "sectionId": "m12",
+   "order": 17,
+   "title": "16 - Modules in Terraform - Part 1",
+   "lengthSec": 545,
+   "kind": "video"
+  },
+  {
+   "id": "m12-18",
+   "sectionId": "m12",
+   "order": 18,
+   "title": "17 - Modules in Terraform - Part 2",
+   "lengthSec": 1731,
+   "kind": "video"
+  },
+  {
+   "id": "m12-19",
+   "sectionId": "m12",
+   "order": 19,
+   "title": "18 - Modules in Terraform - Part 3",
+   "lengthSec": 1068,
+   "kind": "video"
+  },
+  {
+   "id": "m12-20",
+   "sectionId": "m12",
+   "order": 20,
+   "title": "19 - Automate Provisioning EKS cluster with Terraform - Part 1",
+   "lengthSec": 1781,
+   "kind": "video"
+  },
+  {
+   "id": "m12-21",
+   "sectionId": "m12",
+   "order": 21,
+   "title": "20 - Automate Provisioning EKS cluster with Terraform - Part 2",
+   "lengthSec": 910,
+   "kind": "video"
+  },
+  {
+   "id": "m12-22",
+   "sectionId": "m12",
+   "order": 22,
+   "title": "21 - Automate Provisioning EKS cluster with Terraform - Part 3",
+   "lengthSec": 906,
+   "kind": "video"
+  },
+  {
+   "id": "m12-23",
+   "sectionId": "m12",
+   "order": 23,
+   "title": "22 - Complete CI/CD with Terraform - Part 1",
+   "lengthSec": 372,
+   "kind": "video"
+  },
+  {
+   "id": "m12-24",
+   "sectionId": "m12",
+   "order": 24,
+   "title": "23 - Complete CI/CD with Terraform - Part 2",
+   "lengthSec": 1836,
+   "kind": "video"
+  },
+  {
+   "id": "m12-25",
+   "sectionId": "m12",
+   "order": 25,
+   "title": "24 - Complete CI/CD with Terraform - Part 3",
+   "lengthSec": 734,
+   "kind": "video"
+  },
+  {
+   "id": "m12-26",
+   "sectionId": "m12",
+   "order": 26,
+   "title": "25 - Remote State in Terraform",
+   "lengthSec": 605,
+   "kind": "video"
+  },
+  {
+   "id": "m12-27",
+   "sectionId": "m12",
+   "order": 27,
+   "title": "26 - Terraform Best Practices",
+   "lengthSec": 449,
+   "kind": "video"
+  },
+  {
+   "id": "m13-00",
+   "sectionId": "m13",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 208,
+   "kind": "video"
+  },
+  {
+   "id": "m13-01",
+   "sectionId": "m13",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m13-02",
+   "sectionId": "m13",
+   "order": 2,
+   "title": "1 - Introduction to Python",
+   "lengthSec": 431,
+   "kind": "video"
+  },
+  {
+   "id": "m13-03",
+   "sectionId": "m13",
+   "order": 3,
+   "title": "2 - Installation and Local Setup",
+   "lengthSec": 304,
+   "kind": "video"
+  },
+  {
+   "id": "m13-04",
+   "sectionId": "m13",
+   "order": 4,
+   "title": "3 - Our first Python Program",
+   "lengthSec": 83,
+   "kind": "video"
+  },
+  {
+   "id": "m13-05",
+   "sectionId": "m13",
+   "order": 5,
+   "title": "4 - Python IDE vs Simple File Editor",
+   "lengthSec": 209,
+   "kind": "video"
+  },
+  {
+   "id": "m13-06",
+   "sectionId": "m13",
+   "order": 6,
+   "title": "5 - Strings and Number Data Types",
+   "lengthSec": 592,
+   "kind": "video"
+  },
+  {
+   "id": "m13-07",
+   "sectionId": "m13",
+   "order": 7,
+   "title": "6 - Variables",
+   "lengthSec": 566,
+   "kind": "video"
+  },
+  {
+   "id": "m13-08",
+   "sectionId": "m13",
+   "order": 8,
+   "title": "7 - Functions",
+   "lengthSec": 1204,
+   "kind": "video"
+  },
+  {
+   "id": "m13-09",
+   "sectionId": "m13",
+   "order": 9,
+   "title": "8 - Accepting User Input",
+   "lengthSec": 932,
+   "kind": "video"
+  },
+  {
+   "id": "m13-10",
+   "sectionId": "m13",
+   "order": 10,
+   "title": "9 - Conditionals (if / else) and Boolean Data Type",
+   "lengthSec": 1725,
+   "kind": "video"
+  },
+  {
+   "id": "m13-11",
+   "sectionId": "m13",
+   "order": 11,
+   "title": "10 - Error Handling with Try-Except",
+   "lengthSec": 348,
+   "kind": "video"
+  },
+  {
+   "id": "m13-12",
+   "sectionId": "m13",
+   "order": 12,
+   "title": "11 - While Loops",
+   "lengthSec": 744,
+   "kind": "video"
+  },
+  {
+   "id": "m13-13",
+   "sectionId": "m13",
+   "order": 13,
+   "title": "12 - Lists and For Loops",
+   "lengthSec": 1144,
+   "kind": "video"
+  },
+  {
+   "id": "m13-14",
+   "sectionId": "m13",
+   "order": 14,
+   "title": "13 - Comments",
+   "lengthSec": 244,
+   "kind": "video"
+  },
+  {
+   "id": "m13-15",
+   "sectionId": "m13",
+   "order": 15,
+   "title": "14 - Sets",
+   "lengthSec": 665,
+   "kind": "video"
+  },
+  {
+   "id": "m13-16",
+   "sectionId": "m13",
+   "order": 16,
+   "title": "15 - Built-In Functions",
+   "lengthSec": 354,
+   "kind": "video"
+  },
+  {
+   "id": "m13-17",
+   "sectionId": "m13",
+   "order": 17,
+   "title": "16 - Dictionary Data Type",
+   "lengthSec": 1015,
+   "kind": "video"
+  },
+  {
+   "id": "m13-18",
+   "sectionId": "m13",
+   "order": 18,
+   "title": "17 - Modules",
+   "lengthSec": 1102,
+   "kind": "video"
+  },
+  {
+   "id": "m13-19",
+   "sectionId": "m13",
+   "order": 19,
+   "title": "18 - Project: Countdown App",
+   "lengthSec": 1144,
+   "kind": "project"
+  },
+  {
+   "id": "m13-20",
+   "sectionId": "m13",
+   "order": 20,
+   "title": "19 - Packages, PyPI and pip",
+   "lengthSec": 568,
+   "kind": "video"
+  },
+  {
+   "id": "m13-21",
+   "sectionId": "m13",
+   "order": 21,
+   "title": "20 - Project: Automation with Python (Spreadsheet)",
+   "lengthSec": 2937,
+   "kind": "project"
+  },
+  {
+   "id": "m13-22",
+   "sectionId": "m13",
+   "order": 22,
+   "title": "21 - OOP: Classes and Objects",
+   "lengthSec": 1808,
+   "kind": "video"
+  },
+  {
+   "id": "m13-23",
+   "sectionId": "m13",
+   "order": 23,
+   "title": "22 - Project: API Request to GitLab",
+   "lengthSec": 935,
+   "kind": "project"
+  },
+  {
+   "id": "m14-00",
+   "sectionId": "m14",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 274,
+   "kind": "video"
+  },
+  {
+   "id": "m14-01",
+   "sectionId": "m14",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m14-02",
+   "sectionId": "m14",
+   "order": 2,
+   "title": "1 - Introduction to Boto Library (AWS SDK for Python)",
+   "lengthSec": 157,
+   "kind": "video"
+  },
+  {
+   "id": "m14-03",
+   "sectionId": "m14",
+   "order": 3,
+   "title": "2 - Install Boto3 and connect to AWS",
+   "lengthSec": 182,
+   "kind": "video"
+  },
+  {
+   "id": "m14-04",
+   "sectionId": "m14",
+   "order": 4,
+   "title": "3 - Getting familiar with Boto",
+   "lengthSec": 1668,
+   "kind": "video"
+  },
+  {
+   "id": "m14-05",
+   "sectionId": "m14",
+   "order": 5,
+   "title": "4 - Terraform vs Python - understand when to use which tool",
+   "lengthSec": 549,
+   "kind": "video"
+  },
+  {
+   "id": "m14-06",
+   "sectionId": "m14",
+   "order": 6,
+   "title": "5 - Health Check: EC2 Status Checks",
+   "lengthSec": 1464,
+   "kind": "video"
+  },
+  {
+   "id": "m14-07",
+   "sectionId": "m14",
+   "order": 7,
+   "title": "6 - Write a Scheduled Task in Python",
+   "lengthSec": 545,
+   "kind": "schedule"
+  },
+  {
+   "id": "m14-08",
+   "sectionId": "m14",
+   "order": 8,
+   "title": "7 - Configure Server: Add Environment Tags to EC2 Instances",
+   "lengthSec": 786,
+   "kind": "video"
+  },
+  {
+   "id": "m14-09",
+   "sectionId": "m14",
+   "order": 9,
+   "title": "8 - EKS cluster information",
+   "lengthSec": 754,
+   "kind": "video"
+  },
+  {
+   "id": "m14-10",
+   "sectionId": "m14",
+   "order": 10,
+   "title": "9 - Backup EC2 Volumes: Automate creating Snapshots",
+   "lengthSec": 1222,
+   "kind": "video"
+  },
+  {
+   "id": "m14-11",
+   "sectionId": "m14",
+   "order": 11,
+   "title": "10 - Automate cleanup of old Snapshots",
+   "lengthSec": 1350,
+   "kind": "video"
+  },
+  {
+   "id": "m14-12",
+   "sectionId": "m14",
+   "order": 12,
+   "title": "11 - Automate restoring EC2 Volume from the Backup",
+   "lengthSec": 1278,
+   "kind": "video"
+  },
+  {
+   "id": "m14-13",
+   "sectionId": "m14",
+   "order": 13,
+   "title": "12 - Handling Errors",
+   "lengthSec": 241,
+   "kind": "video"
+  },
+  {
+   "id": "m14-14",
+   "sectionId": "m14",
+   "order": 14,
+   "title": "13 - Website Monitoring 1: Scheduled Task to Monitor Application Health",
+   "lengthSec": 852,
+   "kind": "schedule"
+  },
+  {
+   "id": "m14-15",
+   "sectionId": "m14",
+   "order": 15,
+   "title": "14 - Website Monitoring 2: Automated Email Notification",
+   "lengthSec": 1889,
+   "kind": "video"
+  },
+  {
+   "id": "m14-16",
+   "sectionId": "m14",
+   "order": 16,
+   "title": "15 - Website Monitoring 3: Restart Application and Reboot Server",
+   "lengthSec": 2053,
+   "kind": "video"
+  },
+  {
+   "id": "m14-17",
+   "sectionId": "m14",
+   "order": 17,
+   "title": "Take a break and Leave us a Review :)",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m15-00",
+   "sectionId": "m15",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 283,
+   "kind": "video"
+  },
+  {
+   "id": "m15-01",
+   "sectionId": "m15",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m15-02",
+   "sectionId": "m15",
+   "order": 2,
+   "title": "1 - Introduction to Ansible",
+   "lengthSec": 944,
+   "kind": "video"
+  },
+  {
+   "id": "m15-03",
+   "sectionId": "m15",
+   "order": 3,
+   "title": "2 - Install Ansible",
+   "lengthSec": 195,
+   "kind": "video"
+  },
+  {
+   "id": "m15-04",
+   "sectionId": "m15",
+   "order": 4,
+   "title": "3 - Setup Managed Server to Configure with Ansible",
+   "lengthSec": 148,
+   "kind": "video"
+  },
+  {
+   "id": "m15-05",
+   "sectionId": "m15",
+   "order": 5,
+   "title": "4 - Ansible Inventory and Ansible ad-hoc commands",
+   "lengthSec": 639,
+   "kind": "video"
+  },
+  {
+   "id": "m15-06",
+   "sectionId": "m15",
+   "order": 6,
+   "title": "5 - Configure AWS EC2 server with Ansible",
+   "lengthSec": 384,
+   "kind": "video"
+  },
+  {
+   "id": "m15-07",
+   "sectionId": "m15",
+   "order": 7,
+   "title": "6 - Managing Host Key Checking and SSH keys",
+   "lengthSec": 899,
+   "kind": "video"
+  },
+  {
+   "id": "m15-08",
+   "sectionId": "m15",
+   "order": 8,
+   "title": "7 - Introduction to Playbooks",
+   "lengthSec": 965,
+   "kind": "video"
+  },
+  {
+   "id": "m15-09",
+   "sectionId": "m15",
+   "order": 9,
+   "title": "8 - Modules & Collections in Ansible",
+   "lengthSec": 776,
+   "kind": "video"
+  },
+  {
+   "id": "m15-10",
+   "sectionId": "m15",
+   "order": 10,
+   "title": "9 - Project: Deploy Nodejs application - Part 1",
+   "lengthSec": 1042,
+   "kind": "project"
+  },
+  {
+   "id": "m15-11",
+   "sectionId": "m15",
+   "order": 11,
+   "title": "10 - Project: Deploy Nodejs application - Part 2",
+   "lengthSec": 1046,
+   "kind": "project"
+  },
+  {
+   "id": "m15-12",
+   "sectionId": "m15",
+   "order": 12,
+   "title": "11 - Project: Deploy Nodejs application - Part 3",
+   "lengthSec": 428,
+   "kind": "project"
+  },
+  {
+   "id": "m15-13",
+   "sectionId": "m15",
+   "order": 13,
+   "title": "12 - Ansible Variables - make your Playbook customizable",
+   "lengthSec": 1122,
+   "kind": "video"
+  },
+  {
+   "id": "m15-14",
+   "sectionId": "m15",
+   "order": 14,
+   "title": "13 - Project Deploy Nexus - Part 1",
+   "lengthSec": 1686,
+   "kind": "project"
+  },
+  {
+   "id": "m15-15",
+   "sectionId": "m15",
+   "order": 15,
+   "title": "14 - Project Deploy Nexus - Part 2",
+   "lengthSec": 1601,
+   "kind": "project"
+  },
+  {
+   "id": "m15-16",
+   "sectionId": "m15",
+   "order": 16,
+   "title": "15 - Ansible Configuration - Default Inventory File",
+   "lengthSec": 205,
+   "kind": "video"
+  },
+  {
+   "id": "m15-17",
+   "sectionId": "m15",
+   "order": 17,
+   "title": "16 - Project: Run Docker applications - Part 1",
+   "lengthSec": 1667,
+   "kind": "project"
+  },
+  {
+   "id": "m15-18",
+   "sectionId": "m15",
+   "order": 18,
+   "title": "17 - Project: Run Docker applications - Part 2",
+   "lengthSec": 1247,
+   "kind": "project"
+  },
+  {
+   "id": "m15-19",
+   "sectionId": "m15",
+   "order": 19,
+   "title": "18 - Project: Terraform & Ansible",
+   "lengthSec": 1533,
+   "kind": "project"
+  },
+  {
+   "id": "m15-20",
+   "sectionId": "m15",
+   "order": 20,
+   "title": "19 - Dynamic Inventory for EC2 Servers",
+   "lengthSec": 1958,
+   "kind": "video"
+  },
+  {
+   "id": "m15-21",
+   "sectionId": "m15",
+   "order": 21,
+   "title": "20 - Project: Deploying Application in K8s",
+   "lengthSec": 1150,
+   "kind": "project"
+  },
+  {
+   "id": "m15-22",
+   "sectionId": "m15",
+   "order": 22,
+   "title": "21 - Project: Run Ansible from Jenkins Pipeline - Part 1",
+   "lengthSec": 608,
+   "kind": "project"
+  },
+  {
+   "id": "m15-23",
+   "sectionId": "m15",
+   "order": 23,
+   "title": "22 - Project: Run Ansible from Jenkins Pipeline - Part 2",
+   "lengthSec": 1984,
+   "kind": "project"
+  },
+  {
+   "id": "m15-24",
+   "sectionId": "m15",
+   "order": 24,
+   "title": "23 - Project: Run Ansible from Jenkins Pipeline - Part 3",
+   "lengthSec": 302,
+   "kind": "project"
+  },
+  {
+   "id": "m15-25",
+   "sectionId": "m15",
+   "order": 25,
+   "title": "24 - Ansible Roles - Make your Ansible content more reusable and modular",
+   "lengthSec": 1704,
+   "kind": "video"
+  },
+  {
+   "id": "m16-00",
+   "sectionId": "m16",
+   "order": 0,
+   "title": "0 - Module Overview",
+   "lengthSec": 379,
+   "kind": "video"
+  },
+  {
+   "id": "m16-01",
+   "sectionId": "m16",
+   "order": 1,
+   "title": "0 - Module Handout & Checklist",
+   "lengthSec": null,
+   "kind": "handout"
+  },
+  {
+   "id": "m16-02",
+   "sectionId": "m16",
+   "order": 2,
+   "title": "1 - Introduction to Monitoring with Prometheus",
+   "lengthSec": 1255,
+   "kind": "video"
+  },
+  {
+   "id": "m16-03",
+   "sectionId": "m16",
+   "order": 3,
+   "title": "2 - Install Prometheus Stack in Kubernetes",
+   "lengthSec": 1257,
+   "kind": "video"
+  },
+  {
+   "id": "m16-04",
+   "sectionId": "m16",
+   "order": 4,
+   "title": "3 - Data Visualization with Prometheus UI",
+   "lengthSec": 671,
+   "kind": "video"
+  },
+  {
+   "id": "m16-05",
+   "sectionId": "m16",
+   "order": 5,
+   "title": "4 - Introduction to Grafana",
+   "lengthSec": 1405,
+   "kind": "video"
+  },
+  {
+   "id": "m16-06",
+   "sectionId": "m16",
+   "order": 6,
+   "title": "5 - Alert Rules in Prometheus",
+   "lengthSec": 1222,
+   "kind": "video"
+  },
+  {
+   "id": "m16-07",
+   "sectionId": "m16",
+   "order": 7,
+   "title": "6 - Create own Alert Rules - Part 1",
+   "lengthSec": 571,
+   "kind": "video"
+  },
+  {
+   "id": "m16-08",
+   "sectionId": "m16",
+   "order": 8,
+   "title": "7 - Create own Alert Rules - Part 2",
+   "lengthSec": 1245,
+   "kind": "video"
+  },
+  {
+   "id": "m16-09",
+   "sectionId": "m16",
+   "order": 9,
+   "title": "8 - Create own Alert Rules - Part 3",
+   "lengthSec": 339,
+   "kind": "video"
+  },
+  {
+   "id": "m16-10",
+   "sectionId": "m16",
+   "order": 10,
+   "title": "9 - Introduction to Alertmanager",
+   "lengthSec": 514,
+   "kind": "video"
+  },
+  {
+   "id": "m16-11",
+   "sectionId": "m16",
+   "order": 11,
+   "title": "10 - Configure Alertmanager with Email Receiver",
+   "lengthSec": 1326,
+   "kind": "video"
+  },
+  {
+   "id": "m16-12",
+   "sectionId": "m16",
+   "order": 12,
+   "title": "11 - Trigger Alerts for Email Receiver",
+   "lengthSec": 366,
+   "kind": "video"
+  },
+  {
+   "id": "m16-13",
+   "sectionId": "m16",
+   "order": 13,
+   "title": "12 - Monitor Third-Party Applications",
+   "lengthSec": 166,
+   "kind": "video"
+  },
+  {
+   "id": "m16-14",
+   "sectionId": "m16",
+   "order": 14,
+   "title": "13 - Deploy Redis Exporter",
+   "lengthSec": 872,
+   "kind": "video"
+  },
+  {
+   "id": "m16-15",
+   "sectionId": "m16",
+   "order": 15,
+   "title": "14 - Alert Rules & Grafana Dashboard for Redis",
+   "lengthSec": 795,
+   "kind": "video"
+  },
+  {
+   "id": "m16-16",
+   "sectionId": "m16",
+   "order": 16,
+   "title": "15 - Collect & Expose Metrics with Prometheus Client Library (Monitor own App - Part 1)",
+   "lengthSec": 1332,
+   "kind": "video"
+  },
+  {
+   "id": "m16-17",
+   "sectionId": "m16",
+   "order": 17,
+   "title": "16 - Scrape Own Application Metrics & Configure Own Grafana Dashboard (Monitor own App - Part 2)",
+   "lengthSec": 956,
+   "kind": "video"
+  },
+  {
+   "id": "p4-complete-00",
+   "sectionId": "p4-complete",
+   "order": 0,
+   "title": "Share your final feedback with us on your overall bootcamp experience 🙏",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "congrats-00",
+   "sectionId": "congrats",
+   "order": 0,
+   "title": "1 - Congratulations & Wrap Up",
+   "lengthSec": 214,
+   "kind": "video"
+  },
+  {
+   "id": "congrats-01",
+   "sectionId": "congrats",
+   "order": 1,
+   "title": "2 - Apply for the \"Certified DevOps Practitioner\" credential (Digital Badge)",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "congrats-02",
+   "sectionId": "congrats",
+   "order": 2,
+   "title": "3 - How to promote your new DevOps skills",
+   "lengthSec": null,
+   "kind": "admin"
+  },
+  {
+   "id": "m17-00",
+   "sectionId": "m17",
+   "order": 0,
+   "title": "0 - Welcome to the \"DevOps Career Hub\"",
+   "lengthSec": null,
+   "kind": "video"
+  },
+  {
+   "id": "m17-01",
+   "sectionId": "m17",
+   "order": 1,
+   "title": "1 - 4 Essential Tips to Prepare for Job Hunting",
+   "lengthSec": 590,
+   "kind": "video"
+  },
+  {
+   "id": "m17-02",
+   "sectionId": "m17",
+   "order": 2,
+   "title": "2 - How to Use AI to Ace Your Next Job Interview",
+   "lengthSec": 801,
+   "kind": "video"
+  },
+  {
+   "id": "m17-03",
+   "sectionId": "m17",
+   "order": 3,
+   "title": "3 - 4 Personal Lessons That Shaped My Career (And What You Can Learn From It)",
+   "lengthSec": 721,
+   "kind": "video"
+  },
+  {
+   "id": "m17-04",
+   "sectionId": "m17",
+   "order": 4,
+   "title": "4 - How to Negotiate Your Salary (Without Feeling Weird About It)",
+   "lengthSec": null,
+   "kind": "video"
+  },
+  {
+   "id": "m17-05",
+   "sectionId": "m17",
+   "order": 5,
+   "title": "5 - Personal Branding for Engineers — But Not the Cringe Kind",
+   "lengthSec": null,
+   "kind": "video"
+  },
+  {
+   "id": "m17-06",
+   "sectionId": "m17",
+   "order": 6,
+   "title": "6 - How to Negotiate a Raise or Promotion Using Your New Skills",
+   "lengthSec": 559,
+   "kind": "video"
+  },
+  {
+   "id": "m17-07",
+   "sectionId": "m17",
+   "order": 7,
+   "title": "7 - Interview Like a Pro — 6 Strategies That Actually Work",
+   "lengthSec": 694,
+   "kind": "video"
+  },
+  {
+   "id": "m17-08",
+   "sectionId": "m17",
+   "order": 8,
+   "title": "8 - How to Beat the Robot That's Rejecting Your Resume (Resume Building Tips)",
+   "lengthSec": null,
+   "kind": "video"
+  },
+  {
+   "id": "m17-09",
+   "sectionId": "m17",
+   "order": 9,
+   "title": "9 - The Exact Playbook Our Graduates Used to Get Hired",
+   "lengthSec": null,
+   "kind": "video"
+  },
+  {
+   "id": "m17-10",
+   "sectionId": "m17",
+   "order": 10,
+   "title": "10 - Download your \"First 30 Days DevOps Playbook\" [20 Quick Wins]",
+   "lengthSec": null,
+   "kind": "handout"
+  }
+ ]
+}
